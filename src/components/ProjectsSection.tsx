@@ -1,4 +1,3 @@
-
 import ProjectCard from "./ProjectCard";
 import { motion } from "framer-motion";
 
@@ -9,8 +8,9 @@ const ProjectsSection = () => {
       description: "App web para visualizar personajes de Los Simpsons con filtros avanzados.",
       technologies: ["HTML5", "CSS3", "Tailwind", "Vite", "TypeScript", "JavaScript"],
       liveUrl: "https://app-los-simpson-luis-vanegas.vercel.app/",
-      githubUrl: "https://github.com/LuisVanegasCOL",
-      year: "2025"
+      githubUrl: "https://github.com/LuisVanegasCOL/App-Los-Simpson---Luis-Vanegas",
+      year: "2025",
+      imageUrl: "/ProyectoSimpons.jpg"
     },
     {
       title: "App Ping Pong",
@@ -18,15 +18,17 @@ const ProjectsSection = () => {
       technologies: ["React Native Web", "Node.js", "Express.js", "MySQL", "TypeScript", "Railway"],
       liveUrl: "https://luisvanegascol.github.io/AppPingPong/",
       githubUrl: "https://github.com/LuisVanegasCOL/AppPingPong",
-      year: "2025"
+      year: "2025",
+      imageUrl: "/AppPingpong.jpg"
     },
     {
-      title: "Portafolio Luis Vanegas",
-      description: "Mi portafolio profesional online.",
-      technologies: ["HTML", "CSS", "JavaScript"],
+      title: "Portafolio Personal Anterior",
+      description: "Primera versión de mi portafolio personal con diseño responsivo y optimizado para SEO. Incluye secciones de proyectos, habilidades y experiencia profesional.",
+      technologies: ["HTML5", "CSS3", "JavaScript", "Vercel"],
       liveUrl: "https://portafolio-luis-vanegas.vercel.app/",
       githubUrl: "https://github.com/LuisVanegasCOL/PortafolioLuisVanegas",
-      year: "2025"
+      year: "2024",
+      imageUrl: "/AnteriorPortafilio.jpg"
     }
   ];
 
@@ -50,6 +52,7 @@ const ProjectsSection = () => {
               liveUrl={project.liveUrl}
               githubUrl={project.githubUrl}
               year={project.year}
+              imageUrl={project.imageUrl}
             />
           ))}
         </div>

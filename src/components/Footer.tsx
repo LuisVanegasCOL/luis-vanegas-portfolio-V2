@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 
 const Footer = () => {
@@ -22,6 +21,11 @@ const Footer = () => {
               <li>
                 <a href="#about" className="text-primary-foreground/80 hover:text-purple-400 transition-colors">
                   Sobre mí
+                </a>
+              </li>
+              <li>
+                <a href="#resume" className="text-primary-foreground/80 hover:text-purple-400 transition-colors">
+                  Resumen
                 </a>
               </li>
               <li>

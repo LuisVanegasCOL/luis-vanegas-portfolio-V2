@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -26,9 +25,11 @@ const ProjectCard = ({
     <Card className="overflow-hidden border border-border hover:shadow-lg transition-shadow duration-300 h-full flex flex-col">
       <div className="relative h-48 w-full overflow-hidden bg-muted">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background/20"></div>
-        <div className="h-48 w-full bg-purple-100 flex items-center justify-center">
-          <span className="text-3xl font-medium text-purple-300">{title}</span>
-        </div>
+        <img 
+          src={imageUrl} 
+          alt={title}
+          className="w-full h-full object-cover"
+        />
       </div>
       <CardHeader>
         <div className="flex justify-between items-center mb-2">
