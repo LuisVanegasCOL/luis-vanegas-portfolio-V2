@@ -1,0 +1,61 @@
+
+import ProjectCard from "./ProjectCard";
+import { motion } from "framer-motion";
+
+const ProjectsSection = () => {
+  const projects = [
+    {
+      title: "Los Simpsons API",
+      description: "App web para visualizar personajes de Los Simpsons con filtros avanzados.",
+      technologies: ["HTML5", "CSS3", "Tailwind", "Vite", "TypeScript", "JavaScript"],
+      liveUrl: "https://app-los-simpson-luis-vanegas.vercel.app/",
+      githubUrl: "https://github.com/LuisVanegasCOL",
+      year: "2025"
+    },
+    {
+      title: "App Ping Pong",
+      description: "Aplicación web completa para la gestión de torneos y partidos de ping pong. Incluye sistema de rankings, gestión de jugadores y estadísticas en tiempo real.",
+      technologies: ["React Native Web", "Node.js", "Express.js", "MySQL", "TypeScript", "Railway"],
+      liveUrl: "https://luisvanegascol.github.io/AppPingPong/",
+      githubUrl: "https://github.com/LuisVanegasCOL/AppPingPong",
+      year: "2025"
+    },
+    {
+      title: "Portafolio Luis Vanegas",
+      description: "Mi portafolio profesional online.",
+      technologies: ["HTML", "CSS", "JavaScript"],
+      liveUrl: "https://portafolio-luis-vanegas.vercel.app/",
+      githubUrl: "https://github.com/LuisVanegasCOL/PortafolioLuisVanegas",
+      year: "2025"
+    }
+  ];
+
+  return (
+    <section id="projects" className="section-padding px-6 md:px-10 bg-secondary">
+      <div className="max-w-7xl mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold mb-2">Proyectos Destacados</h2>
+        <div className="h-1 w-16 bg-purple-500 mb-8"></div>
+        <p className="text-lg text-muted-foreground mb-12 max-w-2xl">
+          Aquí hay una selección de mis proyectos más recientes y destacados. Cada uno representa 
+          diferentes aspectos de mis habilidades y experiencia en desarrollo.
+        </p>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {projects.map((project, index) => (
+            <ProjectCard
+              key={index}
+              title={project.title}
+              description={project.description}
+              technologies={project.technologies}
+              liveUrl={project.liveUrl}
+              githubUrl={project.githubUrl}
+              year={project.year}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default ProjectsSection;
