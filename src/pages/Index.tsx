@@ -17,23 +17,23 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Header />
       <main>
-        <AnimatedSection delay={0.2}>
+        <AnimatedSection delay={0.1}>
           <HeroSection />
         </AnimatedSection>
         
-        <AnimatedSection delay={0.4}>
+        <AnimatedSection delay={0.2}>
           <ResumeSection />
         </AnimatedSection>
         
-        <AnimatedSection delay={0.6}>
+        <AnimatedSection delay={0.3}>
           <ProjectsSection />
         </AnimatedSection>
         
-        <AnimatedSection delay={0.8}>
+        <AnimatedSection delay={0.4}>
           <SkillsSection />
         </AnimatedSection>
         
-        <AnimatedSection delay={1.0}>
+        <AnimatedSection delay={0.5}>
           <ContactSection />
         </AnimatedSection>
       </main>
