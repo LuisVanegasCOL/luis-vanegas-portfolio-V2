@@ -4,6 +4,24 @@ import { motion } from "framer-motion";
 const ProjectsSection = () => {
   const projects = [
     {
+      title: "Híbrido Tatto",
+      description: "Aplicación web moderna para un estudio de tatuajes, construida con React, TypeScript y Vite. Incluye sistema de gestión de citas, galería de trabajos y diseño responsivo.",
+      technologies: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Shadcn/ui", "React Router", "React Query", "Zod", "React Hook Form"],
+      liveUrl: "https://hibrido-tatto.vercel.app/",
+      githubUrl: "https://github.com/LuisVanegasCOL/HibridoTatto",
+      year: "2025",
+      imageUrl: "/ProyectoHibridotatto.jpg"
+    },
+    {
+      title: "SistemCity Web",
+      description: "Página web corporativa para una empresa de mantenimiento y reparación de ordenadores. Incluye servicios de soporte técnico, reparación de hardware, instalación de software y asesoría tecnológica personalizada.",
+      technologies: ["React 18", "TypeScript", "Tailwind CSS", "Shadcn/UI", "React Router", "React Query", "React Hook Form", "Zod", "Recharts"],
+      liveUrl: "https://sistemcity-web.vercel.app/",
+      githubUrl: "https://github.com/LuisVanegasCOL/SISTEMCITY-web",
+      year: "2025",
+      imageUrl: "/Sistemcity.jpg"
+    },
+    {
       title: "Los Simpsons API",
       description: "App web para visualizar personajes de Los Simpsons con filtros avanzados.",
       technologies: ["HTML5", "CSS3", "Tailwind", "Vite", "TypeScript", "JavaScript"],
