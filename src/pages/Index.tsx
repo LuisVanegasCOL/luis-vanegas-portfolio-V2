@@ -7,7 +7,6 @@ import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import ResumeSection from "@/components/ResumeSection";
 import AnimatedSection from "@/components/ui/animated-section";
-import ViewCounter from "@/components/ViewCounter";
 import { useEffect } from "react";
 
 const Index = () => {
@@ -21,10 +20,7 @@ const Index = () => {
       <main>
         <HeroSection />
         
-        <div className="bg-slate-50 relative">
-          <div className="absolute top-4 right-4 md:top-6 md:right-6 z-10">
-            <ViewCounter />
-          </div>
+        <div className="bg-slate-50">
           <AnimatedSection delay={0.1}>
             <ResumeSection />
           </AnimatedSection>

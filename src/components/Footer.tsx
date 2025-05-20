@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import ViewCounter from "./ViewCounter";
 
 const Footer = () => {
   return (
@@ -104,10 +105,11 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <div className="border-t border-slate-800 mt-10 pt-10 text-center">
+        <div className="border-t border-slate-800 mt-10 pt-10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-slate-400">
             © {new Date().getFullYear()} Luis Vanegas. Todos los derechos reservados.
           </p>
+          <ViewCounter />
         </div>
       </div>
     </footer>

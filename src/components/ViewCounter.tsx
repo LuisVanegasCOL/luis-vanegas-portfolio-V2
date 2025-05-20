@@ -26,9 +26,9 @@ const ViewCounter = () => {
   }, []);
 
   return (
-    <Badge variant="outline" className="flex items-center gap-1 py-1 px-3 bg-white/50 backdrop-blur-sm border border-slate-200 shadow-sm">
-      <Eye className="h-4 w-4 text-slate-600" />
-      <span className="text-sm font-medium text-slate-700">
+    <Badge variant="outline" className="flex items-center gap-1 py-1 px-3 bg-slate-800/80 backdrop-blur-sm border border-slate-700 shadow-sm">
+      <Eye className="h-4 w-4 text-primary" />
+      <span className="text-sm font-medium text-slate-300">
         {viewCount} {viewCount === 1 ? 'visita' : 'visitas'}
       </span>
     </Badge>
