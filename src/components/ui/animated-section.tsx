@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 
@@ -16,13 +17,13 @@ const AnimatedSection = ({ children, className = "", delay = 0 }: AnimatedSectio
   const variants = {
     hidden: { 
       opacity: 0, 
-      y: 50 
+      y: 30
     },
     visible: { 
       opacity: 1, 
       y: 0,
       transition: {
-        duration: 0.4,
+        duration: 0.6,
         delay: delay,
         ease: [0.22, 1, 0.36, 1]
       }

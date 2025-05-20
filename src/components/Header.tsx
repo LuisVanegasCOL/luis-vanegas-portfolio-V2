@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -32,33 +33,33 @@ const Header = () => {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link to="/" className="text-2xl font-bold">
           <span className="text-foreground">Luis</span>
-          <span className="text-purple-500">Vanegas</span>
+          <span className="text-primary">Vanegas</span>
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
-          <a href="#about" className="text-foreground/80 hover:text-purple-500 transition-colors">
+        <nav className="hidden md:flex items-center gap-6">
+          <a href="#about" className="text-slate-600 hover:text-primary transition-colors font-medium">
             Sobre mí
           </a>
-          <a href="#skills" className="text-foreground/80 hover:text-purple-500 transition-colors">
+          <a href="#skills" className="text-slate-600 hover:text-primary transition-colors font-medium">
             Habilidades
           </a>
-          <a href="#resume" className="text-foreground/80 hover:text-purple-500 transition-colors">
+          <a href="#resume" className="text-slate-600 hover:text-primary transition-colors font-medium">
             Resumen
           </a>
-          <a href="#projects" className="text-foreground/80 hover:text-purple-500 transition-colors">
+          <a href="#projects" className="text-slate-600 hover:text-primary transition-colors font-medium">
             Proyectos
           </a>
-          <a href="#contact" className="text-foreground/80 hover:text-purple-500 transition-colors">
+          <a href="#contact" className="text-slate-600 hover:text-primary transition-colors font-medium">
             Contacto
           </a>
-          <Button variant="outline" className="border-purple-500 text-purple-500 hover:bg-purple-500 hover:text-white">
+          <Button className="bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-full px-6">
             <a 
               href="/Luis Vanegas Curriculum 2025.pdf" 
               download
               className="flex items-center gap-2"
             >
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-download">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-download">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -94,40 +95,40 @@ const Header = () => {
           <nav className="flex flex-col gap-4">
             <a
               href="#about"
-              className="text-foreground/80 hover:text-purple-500 transition-colors py-2"
+              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
               onClick={() => setMobileMenuOpen(false)}
             >
               Sobre mí
             </a>
             <a
               href="#skills"
-              className="text-foreground/80 hover:text-purple-500 transition-colors py-2"
+              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
               onClick={() => setMobileMenuOpen(false)}
             >
               Habilidades
             </a>
             <a
               href="#resume"
-              className="text-foreground/80 hover:text-purple-500 transition-colors py-2"
+              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
               onClick={() => setMobileMenuOpen(false)}
             >
               Resumen
             </a>
             <a
               href="#projects"
-              className="text-foreground/80 hover:text-purple-500 transition-colors py-2"
+              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
               onClick={() => setMobileMenuOpen(false)}
             >
               Proyectos
             </a>
             <a
               href="#contact"
-              className="text-foreground/80 hover:text-purple-500 transition-colors py-2"
+              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
               onClick={() => setMobileMenuOpen(false)}
             >
               Contacto
             </a>
-            <Button variant="outline" className="border-purple-500 text-purple-500 hover:bg-purple-500 hover:text-white w-full mt-2">
+            <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-white w-full mt-2">
               <a 
                 href="/Luis Vanegas Curriculum 2025.pdf" 
                 download
