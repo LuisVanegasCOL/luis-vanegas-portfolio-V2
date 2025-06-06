@@ -1,6 +1,5 @@
 
 import { useTheme } from "@/contexts/ThemeContext";
-import { Button } from "./ui/button";
 import { Moon, Sun } from "lucide-react";
 import { Toggle } from "./ui/toggle";
 
