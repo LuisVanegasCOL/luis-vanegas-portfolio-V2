@@ -4,6 +4,15 @@ import { motion } from "framer-motion";
 const ProjectsSection = () => {
   const projects = [
     {
+      title: "MoneyTracker Colombia",
+      description: "Aplicación web moderna para gestión de finanzas personales con dashboard interactivo, gráficos en tiempo real y diseño glassmorphism. Incluye autenticación segura y base de datos para seguimiento de ingresos y gastos.",
+      technologies: ["React 18", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MySQL", "Prisma ORM", "Railway", "Vercel"],
+      liveUrl: "https://wallet-flow-control2.vercel.app/",
+      githubUrl: "https://github.com/LuisVanegasCOL/wallet-flow-control",
+      year: "2025",
+      imageUrl: "/MoneyTackerAPP.png"
+    },
+    {
       title: "Híbrido Tatto",
       description: "Aplicación web moderna para un estudio de tatuajes, construida con React, TypeScript y Vite. Incluye sistema de gestión de citas, galería de trabajos y diseño responsivo.",
       technologies: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Shadcn/ui", "React Router", "React Query", "Zod", "React Hook Form"],
