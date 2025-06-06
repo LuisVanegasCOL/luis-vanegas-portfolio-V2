@@ -16,13 +16,13 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white dark:bg-slate-900">
       <Header />
       <main>
         <HeroSection />
         
         <motion.div 
-          className="bg-slate-50"
+          className="bg-slate-50 dark:bg-slate-900"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.2 }}

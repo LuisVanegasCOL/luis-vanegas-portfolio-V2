@@ -1,11 +1,15 @@
+
 import ProjectCard from "./ProjectCard";
 import { motion } from "framer-motion";
+import { useTranslations } from "@/hooks/use-translations";
 
 const ProjectsSection = () => {
+  const { t } = useTranslations();
+  
   const projects = [
     {
       title: "MoneyTracker Colombia",
-      description: "Aplicación web moderna para gestión de finanzas personales con dashboard interactivo, gráficos en tiempo real y diseño glassmorphism. Incluye autenticación segura y base de datos para seguimiento de ingresos y gastos.",
+      description: t("projects", "moneyTracker"),
       technologies: ["React 18", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MySQL", "Prisma ORM", "Railway", "Vercel"],
       liveUrl: "https://wallet-flow-control2.vercel.app/",
       githubUrl: "https://github.com/LuisVanegasCOL/wallet-flow-control",
@@ -14,7 +18,7 @@ const ProjectsSection = () => {
     },
     {
       title: "Híbrido Tatto",
-      description: "Aplicación web moderna para un estudio de tatuajes, construida con React, TypeScript y Vite. Incluye sistema de gestión de citas, galería de trabajos y diseño responsivo.",
+      description: t("projects", "hibridoTatto"),
       technologies: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Shadcn/ui", "React Router", "React Query", "Zod", "React Hook Form"],
       liveUrl: "https://hibrido-tatto.vercel.app/",
       githubUrl: "https://github.com/LuisVanegasCOL/HibridoTatto",
@@ -23,7 +27,7 @@ const ProjectsSection = () => {
     },
     {
       title: "SistemCity Web",
-      description: "Página web corporativa para una empresa de mantenimiento y reparación de ordenadores. Incluye servicios de soporte técnico, reparación de hardware, instalación de software y asesoría tecnológica personalizada.",
+      description: t("projects", "sistemCity"),
       technologies: ["React 18", "TypeScript", "Tailwind CSS", "Shadcn/UI", "React Router", "React Query", "React Hook Form", "Zod", "Recharts"],
       liveUrl: "https://sistemcity-web.vercel.app/",
       githubUrl: "https://github.com/LuisVanegasCOL/SISTEMCITY-web",
@@ -32,7 +36,7 @@ const ProjectsSection = () => {
     },
     {
       title: "Los Simpsons API",
-      description: "App web para visualizar personajes de Los Simpsons con filtros avanzados.",
+      description: t("projects", "simpsons"),
       technologies: ["HTML5", "CSS3", "Tailwind", "Vite", "TypeScript", "JavaScript"],
       liveUrl: "https://app-los-simpson-luis-vanegas.vercel.app/",
       githubUrl: "https://github.com/LuisVanegasCOL/App-Los-Simpson---Luis-Vanegas",
@@ -41,7 +45,7 @@ const ProjectsSection = () => {
     },
     {
       title: "App Ping Pong",
-      description: "Aplicación web completa para la gestión de torneos y partidos de ping pong. Incluye sistema de rankings, gestión de jugadores y estadísticas en tiempo real.",
+      description: t("projects", "pingPong"),
       technologies: ["React Native Web", "Node.js", "Express.js", "MySQL", "TypeScript", "Railway"],
       liveUrl: "https://luisvanegascol.github.io/AppPingPong/",
       githubUrl: "https://github.com/LuisVanegasCOL/AppPingPong",
@@ -50,7 +54,7 @@ const ProjectsSection = () => {
     },
     {
       title: "Portafolio Personal Anterior",
-      description: "Primera versión de mi portafolio personal con diseño responsivo y optimizado para SEO. Incluye secciones de proyectos, habilidades y experiencia profesional.",
+      description: t("projects", "portfolio"),
       technologies: ["HTML5", "CSS3", "JavaScript", "Vercel"],
       liveUrl: "https://portafolio-luis-vanegas.vercel.app/",
       githubUrl: "https://github.com/LuisVanegasCOL/PortafolioLuisVanegas",
@@ -60,13 +64,12 @@ const ProjectsSection = () => {
   ];
 
   return (
-    <section id="projects" className="section-padding px-6 md:px-10 bg-secondary">
+    <section id="projects" className="section-padding px-6 md:px-10 bg-white dark:bg-slate-900">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold mb-2">Proyectos Destacados</h2>
+        <h2 className="text-3xl md:text-4xl font-bold mb-2 text-slate-900 dark:text-white">{t("projects", "title")}</h2>
         <div className="h-1 w-16 bg-purple-500 mb-8"></div>
-        <p className="text-lg text-muted-foreground mb-12 max-w-2xl">
-          Aquí hay una selección de mis proyectos más recientes y destacados. Cada uno representa 
-          diferentes aspectos de mis habilidades y experiencia en desarrollo.
+        <p className="text-lg text-slate-600 dark:text-slate-400 mb-12 max-w-2xl">
+          {t("projects", "description")}
         </p>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

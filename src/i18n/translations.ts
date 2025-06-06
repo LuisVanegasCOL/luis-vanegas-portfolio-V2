@@ -17,21 +17,80 @@ export const translations = {
       viewProjects: "View Projects",
     },
     resume: {
-      title: "Resume",
+      title: "Professional Summary",
       downloadButton: "Download CV",
       experience: "Years of Experience",
       projects: "Completed Projects",
       clients: "Happy Clients",
       viewResume: "View Resume",
+      workExperience: "Work Experience",
+      education: "Academic Education",
+      // Experiencias laborales
+      currentJob: "IT Technician",
+      currentJobCompany: "ZAIDAN IT Solutions for LIDL | Tarragona, Spain | 2025",
+      currentJobTasks: [
+        "Resolution of N1 and N2 incidents in corporate environments",
+        "Windows Server and Linux systems administration",
+        "Ticket management through ServiceNow and monitoring tools",
+        "Equipment configuration, LAN networks and peripherals"
+      ],
+      previousJob1: "IT Technician",
+      previousJob1Company: "LACASADELPC | Reus, Spain | 2024",
+      previousJob1Tasks: [
+        "Hardware diagnosis and repair (PCs, servers)",
+        "Installation and maintenance of Linux and Windows environments",
+        "Personalized technical support and technology consulting to clients"
+      ],
+      previousJob2: "Support and Projects Engineer",
+      previousJob2Company: "SELECT US | Medellín, Colombia | 2024",
+      previousJob2Tasks: [
+        "Implementation and support for ZKTeco biometric systems",
+        "IT project management and payroll software support",
+        "Coordination with clients for critical incident resolution"
+      ],
+      previousJob3: "Support Analyst II",
+      previousJob3Company: "Teleperformance Colombia | Bogotá, Colombia | 2022 – 2024",
+      previousJob3Tasks: [
+        "Active Directory, Exchange and Linux server administration",
+        "LAN network configuration and VPN access",
+        "Technical support for international client platforms"
+      ],
+      // Educación
+      education1: "Master in Design and Development of Full Stack Web Applications",
+      education1School: "CIPSA, Barcelona",
+      education1Status: "2025 (In progress)",
+      education2: "Fullstack Web Development Bootcamp with Java",
+      education2School: "Tech Talent – Mas Carandell, Spain",
+      education2Status: "2025 (In progress)",
+      education3: "Cybersecurity Specialization",
+      education3School: "Universidad Autónoma de Occidente, Cali – Colombia",
+      education3Status: "2025 (Finishing)",
+      education4: "Systems Engineering",
+      education4School: "Universitaria de Colombia",
+      education4Status: "2022"
     },
     projects: {
-      title: "Projects",
+      title: "Featured Projects",
       subtitle: "My recent work",
       viewProject: "View Project",
+      description: "Here is a selection of my most recent and notable projects. Each one represents different aspects of my skills and experience in development.",
+      // Proyectos específicos
+      moneyTracker: "Modern web application for personal finance management with interactive dashboard, real-time charts and glassmorphism design. Includes secure authentication and database for income and expense tracking.",
+      hibridoTatto: "Modern web application for a tattoo studio, built with React, TypeScript and Vite. Includes appointment management system, work gallery and responsive design.",
+      sistemCity: "Corporate website for a computer maintenance and repair company. Includes technical support services, hardware repair, software installation and personalized technology consulting.",
+      simpsons: "Web app to visualize The Simpsons characters with advanced filters.",
+      pingPong: "Complete web application for managing ping pong tournaments and matches. Includes ranking system, player management and real-time statistics.",
+      portfolio: "First version of my personal portfolio with responsive design and SEO optimized. Includes sections for projects, skills and professional experience.",
+      viewDemo: "View Demo"
     },
     skills: {
-      title: "Skills",
+      title: "Technologies and Skills",
       subtitle: "My technical skills",
+      description: "Throughout my career, I have worked with various technologies and tools. These are some of the main ones I work with regularly.",
+      frontend: "Frontend",
+      backend: "Backend",
+      devops: "DevOps",
+      other: "Others"
     },
     contact: {
       title: "Contact",
@@ -43,6 +102,12 @@ export const translations = {
     },
     footer: {
       rights: "© 2025 Luis Vanegas. All rights reserved.",
+      quickLinks: "Quick Links",
+      about: "About me",
+      resume: "Resume",
+      projects: "Projects",
+      skills: "Skills",
+      contact: "Contact"
     },
   },
   es: {
@@ -62,21 +127,80 @@ export const translations = {
       viewProjects: "Ver proyectos",
     },
     resume: {
-      title: "Currículum",
+      title: "Resumen Profesional",
       downloadButton: "Descargar CV",
       experience: "Años de experiencia",
       projects: "Proyectos completados",
       clients: "Clientes satisfechos",
       viewResume: "Ver Currículum",
+      workExperience: "Experiencia Laboral",
+      education: "Formación Académica",
+      // Experiencias laborales
+      currentJob: "Técnico Informático",
+      currentJobCompany: "ZAIDAN IT Solutions para LIDL | Tarragona, España | 2025",
+      currentJobTasks: [
+        "Resolución de incidencias N1 y N2 en entornos corporativos",
+        "Administración de Windows Server y sistemas Linux",
+        "Gestión de tickets mediante ServiceNow y herramientas de monitoreo",
+        "Configuración de equipos, redes LAN y periféricos"
+      ],
+      previousJob1: "Técnico Informático",
+      previousJob1Company: "LACASADELPC | Reus, España | 2024",
+      previousJob1Tasks: [
+        "Diagnóstico y reparación de hardware (PCs, servidores)",
+        "Instalación y mantenimiento de entornos Linux y Windows",
+        "Soporte técnico personalizado y asesoría tecnológica a clientes"
+      ],
+      previousJob2: "Ingeniero de Soporte y Proyectos",
+      previousJob2Company: "SELECT US | Medellín, Colombia | 2024",
+      previousJob2Tasks: [
+        "Implementación y soporte a sistemas biométricos ZKTeco",
+        "Gestión de proyectos TI y soporte a software de prenómina",
+        "Coordinación con clientes para solución de incidencias críticas"
+      ],
+      previousJob3: "Analista de Soporte II",
+      previousJob3Company: "Teleperformance Colombia | Bogotá, Colombia | 2022 – 2024",
+      previousJob3Tasks: [
+        "Administración de Active Directory, Exchange y servidores Linux",
+        "Configuración de redes LAN y acceso VPN",
+        "Soporte técnico a plataformas de clientes internacionales"
+      ],
+      // Educación
+      education1: "Máster en Diseño y Desarrollo de Aplicaciones Web Full Stack",
+      education1School: "CIPSA, Barcelona",
+      education1Status: "2025 (En curso)",
+      education2: "Bootcamp en Desarrollo Web Fullstack con Java",
+      education2School: "Tech Talent – Mas Carandell, España",
+      education2Status: "2025 (En curso)",
+      education3: "Especialización en Ciberseguridad",
+      education3School: "Universidad Autónoma de Occidente, Cali – Colombia",
+      education3Status: "2025 (Finaliza)",
+      education4: "Ingeniería de Sistemas",
+      education4School: "Universitaria de Colombia",
+      education4Status: "2022"
     },
     projects: {
-      title: "Proyectos",
+      title: "Proyectos Destacados",
       subtitle: "Mi trabajo reciente",
       viewProject: "Ver Proyecto",
+      description: "Aquí hay una selección de mis proyectos más recientes y destacados. Cada uno representa diferentes aspectos de mis habilidades y experiencia en desarrollo.",
+      // Proyectos específicos
+      moneyTracker: "Aplicación web moderna para gestión de finanzas personales con dashboard interactivo, gráficos en tiempo real y diseño glassmorphism. Incluye autenticación segura y base de datos para seguimiento de ingresos y gastos.",
+      hibridoTatto: "Aplicación web moderna para un estudio de tatuajes, construida con React, TypeScript y Vite. Incluye sistema de gestión de citas, galería de trabajos y diseño responsivo.",
+      sistemCity: "Página web corporativa para una empresa de mantenimiento y reparación de ordenadores. Incluye servicios de soporte técnico, reparación de hardware, instalación de software y asesoría tecnológica personalizada.",
+      simpsons: "App web para visualizar personajes de Los Simpsons con filtros avanzados.",
+      pingPong: "Aplicación web completa para la gestión de torneos y partidos de ping pong. Incluye sistema de rankings, gestión de jugadores y estadísticas en tiempo real.",
+      portfolio: "Primera versión de mi portafolio personal con diseño responsivo y optimizado para SEO. Incluye secciones de proyectos, habilidades y experiencia profesional.",
+      viewDemo: "Ver Demo"
     },
     skills: {
-      title: "Habilidades",
+      title: "Tecnologías y Habilidades",
       subtitle: "Mis habilidades técnicas",
+      description: "A lo largo de mi carrera, he trabajado con diversas tecnologías y herramientas. Estas son algunas de las principales con las que trabajo regularmente.",
+      frontend: "Frontend",
+      backend: "Backend",
+      devops: "DevOps",
+      other: "Otros"
     },
     contact: {
       title: "Contacto",
@@ -88,6 +212,12 @@ export const translations = {
     },
     footer: {
       rights: "© 2025 Luis Vanegas. Todos los derechos reservados.",
+      quickLinks: "Enlaces rápidos",
+      about: "Sobre mí",
+      resume: "Resumen",
+      projects: "Proyectos",
+      skills: "Habilidades",
+      contact: "Contacto"
     },
   },
   ca: {
@@ -107,21 +237,80 @@ export const translations = {
       viewProjects: "Veure projectes",
     },
     resume: {
-      title: "Currículum",
+      title: "Resum Professional",
       downloadButton: "Descarregar CV",
       experience: "Anys d'experiència",
       projects: "Projectes completats",
       clients: "Clients satisfets",
       viewResume: "Veure Currículum",
+      workExperience: "Experiència Laboral",
+      education: "Formació Acadèmica",
+      // Experiencias laborales
+      currentJob: "Tècnic Informàtic",
+      currentJobCompany: "ZAIDAN IT Solutions per LIDL | Tarragona, Espanya | 2025",
+      currentJobTasks: [
+        "Resolució d'incidències N1 i N2 en entorns corporatius",
+        "Administració de Windows Server i sistemes Linux",
+        "Gestió de tiquets mitjançant ServiceNow i eines de monitoratge",
+        "Configuració d'equips, xarxes LAN i perifèrics"
+      ],
+      previousJob1: "Tècnic Informàtic",
+      previousJob1Company: "LACASADELPC | Reus, Espanya | 2024",
+      previousJob1Tasks: [
+        "Diagnòstic i reparació de maquinari (PCs, servidors)",
+        "Instal·lació i manteniment d'entorns Linux i Windows",
+        "Suport tècnic personalitzat i assessoria tecnològica a clients"
+      ],
+      previousJob2: "Enginyer de Suport i Projectes",
+      previousJob2Company: "SELECT US | Medellín, Colòmbia | 2024",
+      previousJob2Tasks: [
+        "Implementació i suport a sistemes biomètrics ZKTeco",
+        "Gestió de projectes TI i suport a programari de prenòmina",
+        "Coordinació amb clients per a la solució d'incidències crítiques"
+      ],
+      previousJob3: "Analista de Suport II",
+      previousJob3Company: "Teleperformance Colombia | Bogotà, Colòmbia | 2022 – 2024",
+      previousJob3Tasks: [
+        "Administració d'Active Directory, Exchange i servidors Linux",
+        "Configuració de xarxes LAN i accés VPN",
+        "Suport tècnic a plataformes de clients internacionals"
+      ],
+      // Educación
+      education1: "Màster en Disseny i Desenvolupament d'Aplicacions Web Full Stack",
+      education1School: "CIPSA, Barcelona",
+      education1Status: "2025 (En curs)",
+      education2: "Bootcamp en Desenvolupament Web Fullstack amb Java",
+      education2School: "Tech Talent – Mas Carandell, Espanya",
+      education2Status: "2025 (En curs)",
+      education3: "Especialització en Ciberseguretat",
+      education3School: "Universidad Autónoma de Occidente, Cali – Colòmbia",
+      education3Status: "2025 (Finalitza)",
+      education4: "Enginyeria de Sistemes",
+      education4School: "Universitaria de Colombia",
+      education4Status: "2022"
     },
     projects: {
-      title: "Projectes",
+      title: "Projectes Destacats",
       subtitle: "El meu treball recent",
       viewProject: "Veure Projecte",
+      description: "Aquí hi ha una selecció dels meus projectes més recents i destacats. Cadascun representa diferents aspectes de les meves habilitats i experiència en desenvolupament.",
+      // Proyectos específicos
+      moneyTracker: "Aplicació web moderna per a la gestió de finances personals amb dashboard interactiu, gràfics en temps real i disseny glassmorphism. Inclou autenticació segura i base de dades per al seguiment d'ingressos i despeses.",
+      hibridoTatto: "Aplicació web moderna per a un estudi de tatuatges, construïda amb React, TypeScript i Vite. Inclou sistema de gestió de cites, galeria de treballs i disseny responsiu.",
+      sistemCity: "Pàgina web corporativa per a una empresa de manteniment i reparació d'ordinadors. Inclou serveis de suport tècnic, reparació de maquinari, instal·lació de programari i assessoria tecnològica personalitzada.",
+      simpsons: "App web per visualitzar personatges dels Simpson amb filtres avançats.",
+      pingPong: "Aplicació web completa per a la gestió de tornejos i partits de ping pong. Inclou sistema de rànquings, gestió de jugadors i estadístiques en temps real.",
+      portfolio: "Primera versió del meu portafoli personal amb disseny responsiu i optimitzat per SEO. Inclou seccions de projectes, habilitats i experiència professional.",
+      viewDemo: "Veure Demo"
     },
     skills: {
-      title: "Habilitats",
+      title: "Tecnologies i Habilitats",
       subtitle: "Les meves habilitats tècniques",
+      description: "Al llarg de la meva carrera, he treballit amb diverses tecnologies i eines. Aquestes són algunes de les principals amb les quals treballo regularment.",
+      frontend: "Frontend",
+      backend: "Backend",
+      devops: "DevOps",
+      other: "Altres"
     },
     contact: {
       title: "Contacte",
@@ -133,6 +322,12 @@ export const translations = {
     },
     footer: {
       rights: "© 2025 Luis Vanegas. Tots els drets reservats.",
+      quickLinks: "Enllaços ràpids",
+      about: "Sobre mi",
+      resume: "Resum",
+      projects: "Projectes",
+      skills: "Habilitats",
+      contact: "Contacte"
     },
   },
   fr: {
@@ -152,21 +347,80 @@ export const translations = {
       viewProjects: "Voir les projets",
     },
     resume: {
-      title: "CV",
+      title: "Résumé Professionnel",
       downloadButton: "Télécharger CV",
       experience: "Années d'expérience",
       projects: "Projets complétés",
       clients: "Clients satisfaits",
       viewResume: "Voir CV",
+      workExperience: "Expérience Professionnelle",
+      education: "Formation Académique",
+      // Experiencias laborales
+      currentJob: "Technicien Informatique",
+      currentJobCompany: "ZAIDAN IT Solutions pour LIDL | Tarragone, Espagne | 2025",
+      currentJobTasks: [
+        "Résolution d'incidents N1 et N2 dans des environnements corporatifs",
+        "Administration de Windows Server et systèmes Linux",
+        "Gestion de tickets via ServiceNow et outils de surveillance",
+        "Configuration d'équipements, réseaux LAN et périphériques"
+      ],
+      previousJob1: "Technicien Informatique",
+      previousJob1Company: "LACASADELPC | Reus, Espagne | 2024",
+      previousJob1Tasks: [
+        "Diagnostic et réparation de matériel (PCs, serveurs)",
+        "Installation et maintenance d'environnements Linux et Windows",
+        "Support technique personnalisé et conseil technologique aux clients"
+      ],
+      previousJob2: "Ingénieur Support et Projets",
+      previousJob2Company: "SELECT US | Medellín, Colombie | 2024",
+      previousJob2Tasks: [
+        "Implémentation et support de systèmes biométriques ZKTeco",
+        "Gestion de projets IT et support logiciel de paie",
+        "Coordination avec les clients pour la résolution d'incidents critiques"
+      ],
+      previousJob3: "Analyste Support II",
+      previousJob3Company: "Teleperformance Colombia | Bogotá, Colombie | 2022 – 2024",
+      previousJob3Tasks: [
+        "Administration d'Active Directory, Exchange et serveurs Linux",
+        "Configuration de réseaux LAN et accès VPN",
+        "Support technique pour plateformes de clients internationaux"
+      ],
+      // Educación
+      education1: "Master en Conception et Développement d'Applications Web Full Stack",
+      education1School: "CIPSA, Barcelone",
+      education1Status: "2025 (En cours)",
+      education2: "Bootcamp en Développement Web Fullstack avec Java",
+      education2School: "Tech Talent – Mas Carandell, Espagne",
+      education2Status: "2025 (En cours)",
+      education3: "Spécialisation en Cybersécurité",
+      education3School: "Universidad Autónoma de Occidente, Cali – Colombie",
+      education3Status: "2025 (Se termine)",
+      education4: "Ingénierie des Systèmes",
+      education4School: "Universitaria de Colombia",
+      education4Status: "2022"
     },
     projects: {
-      title: "Projets",
+      title: "Projets en Vedette",
       subtitle: "Mon travail récent",
       viewProject: "Voir le projet",
+      description: "Voici une sélection de mes projets les plus récents et remarquables. Chacun représente différents aspects de mes compétences et expérience en développement.",
+      // Proyectos específicos
+      moneyTracker: "Application web moderne pour la gestion des finances personnelles avec tableau de bord interactif, graphiques en temps réel et design glassmorphism. Inclut une authentification sécurisée et une base de données pour le suivi des revenus et dépenses.",
+      hibridoTatto: "Application web moderne pour un studio de tatouage, construite avec React, TypeScript et Vite. Inclut un système de gestion de rendez-vous, galerie de travaux et design responsive.",
+      sistemCity: "Site web corporatif pour une entreprise de maintenance et réparation d'ordinateurs. Inclut des services de support technique, réparation de matériel, installation de logiciels et conseil technologique personnalisé.",
+      simpsons: "App web pour visualiser les personnages des Simpson avec filtres avancés.",
+      pingPong: "Application web complète pour la gestion de tournois et matchs de ping-pong. Inclut système de classements, gestion de joueurs et statistiques en temps réel.",
+      portfolio: "Première version de mon portfolio personnel avec design responsive et optimisé pour le SEO. Inclut des sections projets, compétences et expérience professionnelle.",
+      viewDemo: "Voir Démo"
     },
     skills: {
-      title: "Compétences",
+      title: "Technologies et Compétences",
       subtitle: "Mes compétences techniques",
+      description: "Tout au long de ma carrière, j'ai travaillé avec diverses technologies et outils. Voici quelques-uns des principaux avec lesquels je travaille régulièrement.",
+      frontend: "Frontend",
+      backend: "Backend",
+      devops: "DevOps",
+      other: "Autres"
     },
     contact: {
       title: "Contact",
@@ -178,6 +432,12 @@ export const translations = {
     },
     footer: {
       rights: "© 2025 Luis Vanegas. Tous droits réservés.",
+      quickLinks: "Liens rapides",
+      about: "À propos",
+      resume: "CV",
+      projects: "Projets",
+      skills: "Compétences",
+      contact: "Contact"
     },
   }
 };
