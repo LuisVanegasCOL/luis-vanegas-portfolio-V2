@@ -18,7 +18,7 @@ const AnimatedCounter = ({
   postfix = ""
 }: AnimatedCounterProps) => {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, threshold: 0.1 });
+  const inView = useInView(ref, { once: true, amount: 0.1 });
   const [count, setCount] = useState(from);
 
   useEffect(() => {
