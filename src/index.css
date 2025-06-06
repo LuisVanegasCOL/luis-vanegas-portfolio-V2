@@ -36,12 +36,42 @@
     --radius: 0.5rem;
   }
 
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 263 70% 50%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 217 32% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 263 70% 50%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 32% 17%;
+    --input: 217 32% 17%;
+    --ring: 263 70% 50%;
+  }
+
   * {
     @apply border-border;
   }
 
   body {
-    @apply bg-gradient-to-br from-slate-50 to-slate-100 text-foreground antialiased;
+    @apply bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 text-foreground antialiased transition-colors duration-300;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
   
@@ -52,7 +82,7 @@
 
 @layer utilities {
   .skill-badge {
-    @apply px-3 py-1 rounded-full inline-flex items-center gap-1 transition-all bg-white shadow-sm border border-slate-200 text-sm font-medium hover:shadow hover:border-primary/30;
+    @apply px-3 py-1 rounded-full inline-flex items-center gap-1 transition-all bg-white dark:bg-slate-800 shadow-sm border border-slate-200 dark:border-slate-700 text-sm font-medium hover:shadow hover:border-primary/30;
   }
   
   .link-underline {
@@ -68,7 +98,7 @@
   }
   
   .glass-card {
-    @apply bg-white/70 backdrop-blur-sm border border-white/20 shadow-lg;
+    @apply bg-white/70 dark:bg-slate-800/70 backdrop-blur-sm border border-white/20 dark:border-slate-700/20 shadow-lg;
   }
   
   .hover-lift {

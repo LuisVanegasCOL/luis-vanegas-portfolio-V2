@@ -58,7 +58,7 @@ export const TypewriterEffect = ({
   }, [currentText, currentWordIndex, delay, isDeleting, loop, words, typingSpeed]);
 
   return (
-    <div className={cn("flex items-center", className)}>
+    <div className={cn("flex items-center text-foreground", className)}>
       <span className="inline-block overflow-hidden">{currentText}</span>
       <span className={cn("ml-1 inline-block h-5 w-[3px] animate-blink bg-primary", cursorClassName)}></span>
     </div>
