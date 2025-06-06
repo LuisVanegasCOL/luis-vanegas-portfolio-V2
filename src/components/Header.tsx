@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("about");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -13,6 +14,23 @@ const Header = () => {
         setIsScrolled(true);
       } else {
         setIsScrolled(false);
+      }
+      
+      // Determinar la sección activa basada en la posición de scroll
+      const sections = ["about", "resume", "projects", "skills", "contact"];
+      const currentPos = window.scrollY + 100;
+      
+      for (const section of sections) {
+        const element = document.getElementById(section);
+        if (element) {
+          const top = element.offsetTop;
+          const height = element.offsetHeight;
+          
+          if (currentPos >= top && currentPos <= top + height) {
+            setActiveSection(section);
+            break;
+          }
+        }
       }
     };
 
@@ -22,9 +40,23 @@ const Header = () => {
     };
   }, []);
 
+  const scrollToSection = (sectionId: string) => {
+    const section = document.getElementById(sectionId);
+    if (section) {
+      // Cerrar el menú móvil si está abierto
+      setMobileMenuOpen(false);
+      
+      // Scroll suave a la sección
+      window.scrollTo({
+        top: section.offsetTop - 80, // Ajustar para el header
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 px-6 md:px-10 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 px-6 md:px-10 transition-all duration-500 ${
         isScrolled
           ? "bg-white/80 backdrop-blur-md py-4 shadow-md"
           : "bg-transparent py-6"
@@ -38,22 +70,87 @@ const Header = () => {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-6">
-          <a href="#about" className="text-slate-600 hover:text-primary transition-colors font-medium">
+          <a 
+            href="#about" 
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("about");
+            }}
+            className={`relative transition-colors font-medium ${
+              activeSection === "about" 
+                ? "text-primary" 
+                : "text-slate-600 hover:text-primary"
+            } after:absolute after:left-0 after:bottom-[-4px] after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out ${
+              activeSection === "about" ? "after:scale-x-100" : ""
+            } hover:after:scale-x-100`}
+          >
             Sobre mí
           </a>
-          <a href="#skills" className="text-slate-600 hover:text-primary transition-colors font-medium">
+          <a 
+            href="#skills" 
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("skills");
+            }}
+            className={`relative transition-colors font-medium ${
+              activeSection === "skills" 
+                ? "text-primary" 
+                : "text-slate-600 hover:text-primary"
+            } after:absolute after:left-0 after:bottom-[-4px] after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out ${
+              activeSection === "skills" ? "after:scale-x-100" : ""
+            } hover:after:scale-x-100`}
+          >
             Habilidades
           </a>
-          <a href="#resume" className="text-slate-600 hover:text-primary transition-colors font-medium">
+          <a 
+            href="#resume" 
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("resume");
+            }}
+            className={`relative transition-colors font-medium ${
+              activeSection === "resume" 
+                ? "text-primary" 
+                : "text-slate-600 hover:text-primary"
+            } after:absolute after:left-0 after:bottom-[-4px] after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out ${
+              activeSection === "resume" ? "after:scale-x-100" : ""
+            } hover:after:scale-x-100`}
+          >
             Resumen
           </a>
-          <a href="#projects" className="text-slate-600 hover:text-primary transition-colors font-medium">
+          <a 
+            href="#projects" 
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("projects");
+            }}
+            className={`relative transition-colors font-medium ${
+              activeSection === "projects" 
+                ? "text-primary" 
+                : "text-slate-600 hover:text-primary"
+            } after:absolute after:left-0 after:bottom-[-4px] after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out ${
+              activeSection === "projects" ? "after:scale-x-100" : ""
+            } hover:after:scale-x-100`}
+          >
             Proyectos
           </a>
-          <a href="#contact" className="text-slate-600 hover:text-primary transition-colors font-medium">
+          <a 
+            href="#contact" 
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("contact");
+            }}
+            className={`relative transition-colors font-medium ${
+              activeSection === "contact" 
+                ? "text-primary" 
+                : "text-slate-600 hover:text-primary"
+            } after:absolute after:left-0 after:bottom-[-4px] after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out ${
+              activeSection === "contact" ? "after:scale-x-100" : ""
+            } hover:after:scale-x-100`}
+          >
             Contacto
           </a>
-          <Button className="bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-full px-6">
+          <Button className="bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-full px-6 transition-all duration-300 hover:scale-105">
             <a 
               href="/Luis Vanegas Curriculum 2025.pdf" 
               download
@@ -95,40 +192,65 @@ const Header = () => {
           <nav className="flex flex-col gap-4">
             <a
               href="#about"
-              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("about");
+              }}
+              className={`text-slate-600 hover:text-primary transition-colors font-medium py-2 ${
+                activeSection === "about" ? "text-primary" : ""
+              }`}
             >
               Sobre mí
             </a>
             <a
               href="#skills"
-              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("skills");
+              }}
+              className={`text-slate-600 hover:text-primary transition-colors font-medium py-2 ${
+                activeSection === "skills" ? "text-primary" : ""
+              }`}
             >
               Habilidades
             </a>
             <a
               href="#resume"
-              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("resume");
+              }}
+              className={`text-slate-600 hover:text-primary transition-colors font-medium py-2 ${
+                activeSection === "resume" ? "text-primary" : ""
+              }`}
             >
               Resumen
             </a>
             <a
               href="#projects"
-              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("projects");
+              }}
+              className={`text-slate-600 hover:text-primary transition-colors font-medium py-2 ${
+                activeSection === "projects" ? "text-primary" : ""
+              }`}
             >
               Proyectos
             </a>
             <a
               href="#contact"
-              className="text-slate-600 hover:text-primary transition-colors font-medium py-2"
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("contact");
+              }}
+              className={`text-slate-600 hover:text-primary transition-colors font-medium py-2 ${
+                activeSection === "contact" ? "text-primary" : ""
+              }`}
             >
               Contacto
             </a>
-            <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-white w-full mt-2">
+            <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-white w-full mt-2 transition-all duration-300 hover:scale-105">
               <a 
                 href="/Luis Vanegas Curriculum 2025.pdf" 
                 download

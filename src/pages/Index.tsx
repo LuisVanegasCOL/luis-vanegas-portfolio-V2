@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import ResumeSection from "@/components/ResumeSection";
 import AnimatedSection from "@/components/ui/animated-section";
 import { useEffect } from "react";
+import { motion } from "framer-motion";
 
 const Index = () => {
   useEffect(() => {
@@ -20,11 +21,16 @@ const Index = () => {
       <main>
         <HeroSection />
         
-        <div className="bg-slate-50">
+        <motion.div 
+          className="bg-slate-50"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+        >
           <AnimatedSection delay={0.1}>
             <ResumeSection />
           </AnimatedSection>
-        </div>
+        </motion.div>
         
         <AnimatedSection delay={0.1}>
           <ProjectsSection />
