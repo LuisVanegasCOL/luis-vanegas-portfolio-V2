@@ -1,4 +1,3 @@
-
 import ProjectCard from "./ProjectCard";
 import { motion } from "framer-motion";
 import { useTranslations } from "@/hooks/use-translations";
@@ -83,6 +82,7 @@ const ProjectsSection = () => {
               githubUrl={project.githubUrl}
               year={project.year}
               imageUrl={project.imageUrl}
+              isFeatured={true}
             />
           ))}
         </div>
