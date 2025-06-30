@@ -4,7 +4,6 @@ import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import { useTranslations } from "@/hooks/use-translations";
-import Atropos from 'atropos/react';
 
 interface ProjectCardProps {
   title: string;
@@ -32,7 +31,7 @@ const ProjectCard = ({
   
   const cardContent = (
     <Card className="overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 transition-shadow duration-300 h-full flex flex-col shadow-sm hover:shadow-xl">
-      <div className="relative h-48 w-full overflow-hidden bg-slate-100 dark:bg-slate-700" data-atropos-offset="5">
+      <div className="relative h-48 w-full overflow-hidden bg-slate-100 dark:bg-slate-700">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background/20"></div>
         <motion.img 
           src={imageUrl} 
@@ -40,34 +39,32 @@ const ProjectCard = ({
           className="w-full h-full object-cover"
           animate={{ scale: isHovered ? 1.05 : 1 }}
           transition={{ duration: 0.5 }}
-          data-atropos-offset="10"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
         {isFeatured && (
-          <div className="absolute top-4 right-4 z-10" data-atropos-offset="15">
+          <div className="absolute top-4 right-4 z-10">
             <Badge className="bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-lg">
               ⭐ Destacado
             </Badge>
           </div>
         )}
       </div>
-      <CardHeader data-atropos-offset="3">
+      <CardHeader>
         <div className="flex justify-between items-center mb-2">
-          <CardTitle className="text-gradient text-slate-900 dark:text-white" data-atropos-offset="5">{title}</CardTitle>
-          <Badge variant="outline" className="border-purple-200 bg-purple-50 text-purple-700 dark:border-purple-400 dark:bg-purple-900/30 dark:text-purple-300" data-atropos-offset="7">
+          <CardTitle className="text-gradient text-slate-900 dark:text-white">{title}</CardTitle>
+          <Badge variant="outline" className="border-purple-200 bg-purple-50 text-purple-700 dark:border-purple-400 dark:bg-purple-900/30 dark:text-purple-300">
             {year}
           </Badge>
         </div>
-        <CardDescription className="text-slate-600 dark:text-slate-400" data-atropos-offset="4">{description}</CardDescription>
+        <CardDescription>{description}</CardDescription>
       </CardHeader>
-      <CardContent className="flex-grow" data-atropos-offset="2">
+      <CardContent className="flex-grow">
         <div className="flex flex-wrap gap-2 mt-2">
           {technologies.map((tech, index) => (
             <motion.div key={index} whileHover={{ y: -2, scale: 1.05 }}>
               <Badge 
                 variant="secondary" 
                 className="bg-purple-50 text-purple-700 border border-purple-100 dark:bg-purple-900/30 dark:text-purple-300 dark:border-purple-700"
-                data-atropos-offset={isFeatured ? `${3 + (index % 3)}` : undefined}
               >
                 {tech}
               </Badge>
@@ -75,9 +72,9 @@ const ProjectCard = ({
           ))}
         </div>
       </CardContent>
-      <CardFooter className="flex gap-4" data-atropos-offset="6">
+      <CardFooter className="flex gap-4">
         {liveUrl && (
-          <Button variant="default" className="flex-1 bg-purple-600 hover:bg-purple-700 dark:bg-purple-700 dark:hover:bg-purple-800" data-atropos-offset="8">
+          <Button variant="default" className="flex-1 bg-purple-600 hover:bg-purple-700 dark:bg-purple-700 dark:hover:bg-purple-800">
             <a 
               href={liveUrl} 
               target="_blank" 
@@ -93,7 +90,7 @@ const ProjectCard = ({
             </a>
           </Button>
         )}
-        <Button variant="outline" className="flex-1 border-purple-200 text-purple-700 hover:bg-purple-50 dark:border-purple-600 dark:text-purple-300 dark:hover:bg-purple-900/20" data-atropos-offset="8">
+        <Button variant="outline" className="flex-1 border-purple-200 text-purple-700 hover:bg-purple-50 dark:border-purple-600 dark:text-purple-300 dark:hover:bg-purple-900/20">
           <a 
             href={githubUrl} 
             target="_blank" 
@@ -120,18 +117,7 @@ const ProjectCard = ({
         onHoverEnd={() => setIsHovered(false)}
         className="h-full"
       >
-        <Atropos
-          className="atropos-banner h-full"
-          activeOffset={40}
-          shadowScale={1.05}
-          onEnter={() => setIsHovered(true)}
-          onLeave={() => setIsHovered(false)}
-          rotate={true}
-          rotateXMax={15}
-          rotateYMax={15}
-        >
-          {cardContent}
-        </Atropos>
+        {cardContent}
       </motion.div>
     );
   }
