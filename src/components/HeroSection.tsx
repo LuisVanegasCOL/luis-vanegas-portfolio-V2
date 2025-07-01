@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import AnimatedSection from "@/components/ui/animated-section";
 import { useParallax } from "@/hooks/use-parallax";
@@ -120,7 +119,7 @@ const HeroSection = () => {
                 transition={{ type: "spring", stiffness: 400, damping: 10 }}
               >
                 <img 
-                  src="/Perfil.jpg" 
+                  src="/Perfil.png" 
                   alt="Luis Vanegas" 
                   className="w-full h-full object-cover"
                 />
