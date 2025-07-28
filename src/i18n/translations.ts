@@ -58,10 +58,10 @@ export const translations = {
       // Educación
       education1: "Master in Design and Development of Full Stack Web Applications",
       education1School: "CIPSA, Barcelona",
-      education1Status: "2025 (In progress)",
+      education1Status: "2025",
       education2: "Fullstack Web Development Bootcamp with Java",
       education2School: "Tech Talent – Mas Carandell, Spain",
-      education2Status: "2025 (In progress)",
+      education2Status: "2025",
       education3: "Cybersecurity Specialization",
       education3School: "Universidad Autónoma de Occidente, Cali – Colombia",
       education3Status: "2025 (Finishing)",
@@ -81,6 +81,7 @@ export const translations = {
       simpsons: "Web app to visualize The Simpsons characters with advanced filters.",
       pingPong: "Complete web application for managing ping pong tournaments and matches. Includes ranking system, player management and real-time statistics.",
       portfolio: "First version of my personal portfolio with responsive design and SEO optimized. Includes sections for projects, skills and professional experience.",
+      marketplaceTarragona: "Marketplace Tarragona is the winner project of Hackathon TechTalent 2024. Connects local producers with consumers using AI, real-time analytics and inventory management. Includes smart chatbot, admin panel, dashboards and mobile-optimized experience. Built with React, Flask, MySQL, Tailwind and Ollama. More info and demo in the repository.",
       viewDemo: "View Demo"
     },
     skills: {
@@ -168,10 +169,10 @@ export const translations = {
       // Educación
       education1: "Máster en Diseño y Desarrollo de Aplicaciones Web Full Stack",
       education1School: "CIPSA, Barcelona",
-      education1Status: "2025 (En curso)",
+      education1Status: "2025",
       education2: "Bootcamp en Desarrollo Web Fullstack con Java",
       education2School: "Tech Talent – Mas Carandell, España",
-      education2Status: "2025 (En curso)",
+      education2Status: "2025",
       education3: "Especialización en Ciberseguridad",
       education3School: "Universidad Autónoma de Occidente, Cali – Colombia",
       education3Status: "2025 (Finaliza)",
@@ -191,6 +192,7 @@ export const translations = {
       simpsons: "App web para visualizar personajes de Los Simpsons con filtros avanzados.",
       pingPong: "Aplicación web completa para la gestión de torneos y partidos de ping pong. Incluye sistema de rankings, gestión de jugadores y estadísticas en tiempo real.",
       portfolio: "Primera versión de mi portafolio personal con diseño responsivo y optimizado para SEO. Incluye secciones de proyectos, habilidades y experiencia profesional.",
+      marketplaceTarragona: "Marketplace Tarragona es una plataforma ganadora del Hackathon TechTalent 2024. Conecta productores locales con consumidores usando IA, analytics en tiempo real y gestión de inventario. Incluye chatbot inteligente, panel administrativo, dashboards y experiencia móvil optimizada. Proyecto desarrollado con React, Flask, MySQL, Tailwind y Ollama. Más información y demo en el repositorio.",
       viewDemo: "Ver Demo"
     },
     skills: {
@@ -245,7 +247,7 @@ export const translations = {
       viewResume: "Veure Currículum",
       workExperience: "Experiència Laboral",
       education: "Formació Acadèmica",
-      // Experiencias laborales
+      // Experiencies laborals
       currentJob: "Tècnic Informàtic",
       currentJobCompany: "ZAIDAN IT Solutions per LIDL | Tarragona, Espanya | 2025",
       currentJobTasks: [
@@ -278,10 +280,10 @@ export const translations = {
       // Educación
       education1: "Màster en Disseny i Desenvolupament d'Aplicacions Web Full Stack",
       education1School: "CIPSA, Barcelona",
-      education1Status: "2025 (En curs)",
+      education1Status: "2025",
       education2: "Bootcamp en Desenvolupament Web Fullstack amb Java",
       education2School: "Tech Talent – Mas Carandell, Espanya",
-      education2Status: "2025 (En curs)",
+      education2Status: "2025",
       education3: "Especialització en Ciberseguretat",
       education3School: "Universidad Autónoma de Occidente, Cali – Colòmbia",
       education3Status: "2025 (Finalitza)",
@@ -299,8 +301,9 @@ export const translations = {
       hibridoTatto: "Aplicació web moderna per a un estudi de tatuatges, construïda amb React, TypeScript i Vite. Inclou sistema de gestió de cites, galeria de treballs i disseny responsiu.",
       sistemCity: "Pàgina web corporativa per a una empresa de manteniment i reparació d'ordinadors. Inclou serveis de suport tècnic, reparació de maquinari, instal·lació de programari i assessoria tecnològica personalitzada.",
       simpsons: "App web per visualitzar personatges dels Simpson amb filtres avançats.",
-      pingPong: "Aplicació web completa per a la gestió de tornejos i partits de ping pong. Inclou sistema de rànquings, gestió de jugadors i estadístiques en temps real.",
-      portfolio: "Primera versió del meu portafoli personal amb disseny responsiu i optimitzat per SEO. Inclou seccions de projectes, habilitats i experiència professional.",
+      pingPong: "Aplicació web completa per a la gestió de tornejos i partits de ping pong. Inclut système de rànquings, gestió de jugadors i estadístiques en temps real.",
+      portfolio: "Primera versió del meu portafoli personal amb disseny responsiu i optimitzat per SEO. Inclut des sections de projectes, habilitats i experiència professional.",
+      marketplaceTarragona: "Marketplace Tarragona es una plataforma ganadora del Hackathon TechTalent 2024. Conecta productores locales con consumidores usando IA, analytics en tiempo real y gestión de inventario. Incluye chatbot inteligente, panel administrativo, dashboards y experiencia móvil optimizada. Proyecto desarrollado con React, Flask, MySQL, Tailwind y Ollama. Más información y demo en el repositorio.",
       viewDemo: "Veure Demo"
     },
     skills: {
@@ -411,6 +414,7 @@ export const translations = {
       simpsons: "App web pour visualiser les personnages des Simpson avec filtres avancés.",
       pingPong: "Application web complète pour la gestion de tournois et matchs de ping-pong. Inclut système de classements, gestion de joueurs et statistiques en temps réel.",
       portfolio: "Première version de mon portfolio personnel avec design responsive et optimisé pour le SEO. Inclut des sections projets, compétences et expérience professionnelle.",
+      marketplaceTarragona: "Marketplace Tarragona is the winner project of Hackathon TechTalent 2024. Connects local producers with consumers using AI, real-time analytics and inventory management. Includes smart chatbot, admin panel, dashboards and mobile-optimized experience. Built with React, Flask, MySQL, Tailwind and Ollama. More info and demo in the repository.",
       viewDemo: "Voir Démo"
     },
     skills: {

@@ -52,6 +52,18 @@ const HeroSection = () => {
             >
               <a href="#projects">{t("hero", "viewProjects")}</a>
             </Button>
+            <Button
+              asChild
+              variant="secondary"
+              className="rounded-full px-8 py-6 transition-transform hover:scale-105 duration-300 flex items-center gap-2"
+            >
+              <a href="/Luis Vanegas 2025.pdf" download target="_blank" rel="noopener noreferrer" className="no-underline flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" className="inline-block">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" />
+                </svg>
+                {t("resume", "downloadButton")}
+              </a>
+            </Button>
           </div>
           
           <div className="flex gap-5 mt-8">

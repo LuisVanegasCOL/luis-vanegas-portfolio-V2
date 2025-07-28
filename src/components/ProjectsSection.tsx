@@ -7,6 +7,15 @@ const ProjectsSection = () => {
   
   const projects = [
     {
+      title: "Marketplace Tarragona",
+      description: t("projects", "marketplaceTarragona"),
+      technologies: ["React 18", "TypeScript", "Tailwind CSS", "Flask", "Python", "MySQL", "Ollama", "Power BI"],
+      liveUrl: "", // Si tienes un enlace demo, colócalo aquí
+      githubUrl: "https://github.com/LuisVanegasCOL/Hackathon-TechTalent--Tarragona-2025",
+      year: "2025",
+      imageUrl: "/HackatonAPP.png"
+    },
+    {
       title: "MoneyTracker Colombia",
       description: t("projects", "moneyTracker"),
       technologies: ["React 18", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MySQL", "Prisma ORM", "Railway", "Vercel"],
