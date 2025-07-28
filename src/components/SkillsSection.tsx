@@ -143,39 +143,39 @@ const SkillsSection = () => {
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaCode /> Lenguajes de Programación</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaCode /> {t("skills", "programmingLanguages")}</h3>
             {renderSkillBadges(languageSkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaServer /> Backend y APIs</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaServer /> {t("skills", "backendApis")}</h3>
             {renderSkillBadges(backendSkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaLaptopCode /> Frontend & UI</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaLaptopCode /> {t("skills", "frontendUi")}</h3>
             {renderSkillBadges(frontendSkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><MdComputer /> Diseño y Prototipado</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><MdComputer /> {t("skills", "designPrototyping")}</h3>
             {renderSkillBadges(designSkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaDatabase /> Bases de Datos</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaDatabase /> {t("skills", "databases")}</h3>
             {renderSkillBadges(databaseSkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><MdCloud /> Análisis y Visualización de Datos</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><MdCloud /> {t("skills", "dataAnalysis")}</h3>
             {renderSkillBadges(dataSkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaShieldAlt /> Ciberseguridad & Pentesting</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaShieldAlt /> {t("skills", "cybersecurity")}</h3>
             {renderSkillBadges(securitySkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaTools /> Herramientas de Desarrollo y DevOps</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaTools /> {t("skills", "devOps")}</h3>
             {renderSkillBadges(devOpsSkills)}
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaLaptopCode /> Sistemas Operativos</h3>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaLaptopCode /> {t("skills", "operatingSystems")}</h3>
             {renderSkillBadges(osSkills)}
           </div>
         </div>

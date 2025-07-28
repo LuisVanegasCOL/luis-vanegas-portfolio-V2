@@ -88,10 +88,15 @@ export const translations = {
       title: "Technologies and Skills",
       subtitle: "My technical skills",
       description: "Throughout my career, I have worked with various technologies and tools. These are some of the main ones I work with regularly.",
-      frontend: "Frontend",
-      backend: "Backend",
-      devops: "DevOps",
-      other: "Others"
+      programmingLanguages: "Programming Languages",
+      backendApis: "Backend & APIs",
+      frontendUi: "Frontend & UI",
+      designPrototyping: "Design & Prototyping",
+      databases: "Databases",
+      dataAnalysis: "Data Analysis & Visualization",
+      cybersecurity: "Cybersecurity & Pentesting",
+      devOps: "Development & DevOps Tools",
+      operatingSystems: "Operating Systems"
     },
     contact: {
       title: "Contact",
@@ -199,10 +204,15 @@ export const translations = {
       title: "Tecnologías y Habilidades",
       subtitle: "Mis habilidades técnicas",
       description: "A lo largo de mi carrera, he trabajado con diversas tecnologías y herramientas. Estas son algunas de las principales con las que trabajo regularmente.",
-      frontend: "Frontend",
-      backend: "Backend",
-      devops: "DevOps",
-      other: "Otros"
+      programmingLanguages: "Lenguajes de Programación",
+      backendApis: "Backend y APIs",
+      frontendUi: "Frontend y UI",
+      designPrototyping: "Diseño y Prototipado",
+      databases: "Bases de Datos",
+      dataAnalysis: "Análisis y Visualización de Datos",
+      cybersecurity: "Ciberseguridad y Pentesting",
+      devOps: "Herramientas de Desarrollo y DevOps",
+      operatingSystems: "Sistemas Operativos"
     },
     contact: {
       title: "Contacto",
@@ -310,10 +320,15 @@ export const translations = {
       title: "Tecnologies i Habilitats",
       subtitle: "Les meves habilitats tècniques",
       description: "Al llarg de la meva carrera, he treballit amb diverses tecnologies i eines. Aquestes són algunes de les principals amb les quals treballo regularment.",
-      frontend: "Frontend",
-      backend: "Backend",
-      devops: "DevOps",
-      other: "Altres"
+      programmingLanguages: "Llenguatges de Programació",
+      backendApis: "Backend i APIs",
+      frontendUi: "Frontend i UI",
+      designPrototyping: "Disseny i Prototipatge",
+      databases: "Bases de Dades",
+      dataAnalysis: "Anàlisi i Visualització de Dades",
+      cybersecurity: "Ciberseguretat i Pentesting",
+      devOps: "Eines de Desenvolupament i DevOps",
+      operatingSystems: "Sistemes Operatius"
     },
     contact: {
       title: "Contacte",
@@ -420,11 +435,16 @@ export const translations = {
     skills: {
       title: "Technologies et Compétences",
       subtitle: "Mes compétences techniques",
-      description: "Tout au long de ma carrière, j'ai travaillé avec diverses technologies et outils. Voici quelques-uns des principaux avec lesquels je travaille régulièrement.",
-      frontend: "Frontend",
-      backend: "Backend",
-      devops: "DevOps",
-      other: "Autres"
+      description: "Tout au long de ma carrière, j'ai travaillé avec diverses technologies et outils. Voici quelques-unes des principales avec lesquelles je travaille régulièrement.",
+      programmingLanguages: "Langages de Programmation",
+      backendApis: "Backend et APIs",
+      frontendUi: "Frontend et UI",
+      designPrototyping: "Design et Prototypage",
+      databases: "Bases de Données",
+      dataAnalysis: "Analyse et Visualisation de Données",
+      cybersecurity: "Cybersécurité et Pentesting",
+      devOps: "Outils de Développement et DevOps",
+      operatingSystems: "Systèmes d'Exploitation"
     },
     contact: {
       title: "Contact",
