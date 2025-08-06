@@ -83,7 +83,7 @@ const Footer = () => {
             </ul>
             <div className="flex gap-4 mt-6">
               <a 
-                href="https://www.linkedin.com/in/luis-ricardo-vanegas-granados-a4061920a/" 
+                href="https://www.linkedin.com/in/luisvanegasdev/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-slate-800 dark:bg-slate-900 p-2 rounded-full text-slate-300 hover:text-primary hover:bg-slate-700 dark:hover:bg-slate-800 transition-colors"

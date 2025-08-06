@@ -68,7 +68,7 @@ const HeroSection = () => {
           
           <div className="flex gap-5 mt-8">
             <a 
-              href="https://www.linkedin.com/in/luis-ricardo-vanegas-granados-a4061920a/" 
+              href="https://www.linkedin.com/in/luisvanegasdev/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="bg-white dark:bg-slate-800 p-3 rounded-full shadow-sm border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary/30 transition-all duration-300 hover:scale-110"

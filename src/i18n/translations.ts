@@ -10,9 +10,9 @@ export const translations = {
     },
     hero: {
       greeting: "👋 Hello! I'm",
-      title: ["Luis Vanegas", "Fullstack Developer", "Cybersecurity Specialist", "Systems Engineer"],
-      subtitle: "Systems Engineer | Cybersecurity Specialist | Fullstack Developer",
-      description: "Passionate about technology, web development, and cybersecurity. With extensive experience in technical support, systems administration, IT infrastructure management, and cybersecurity.",
+      title: ["Luis Ricardo Vanegas G.", "Systems Engineer", "Fullstack Development Master", "Cybersecurity Specialist"],
+      subtitle: "Systems Engineer – Cybersecurity Postgraduate – Fullstack Development",
+      description: "Systems Engineer with postgraduate training in Cybersecurity and Master's in Fullstack Web Development. Experience in N1 and N2 technical support, Linux and Windows systems administration, modern frontend and backend development, and advanced cybersecurity knowledge.",
       contactMe: "Contact Me",
       viewProjects: "View Projects",
     },
@@ -27,12 +27,11 @@ export const translations = {
       education: "Academic Education",
       // Experiencias laborales
       currentJob: "IT Technician",
-      currentJobCompany: "ZAIDAN IT Solutions for LIDL | Tarragona, Spain | 2025",
+      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONA, SPAIN — 2025",
       currentJobTasks: [
-        "Resolution of N1 and N2 incidents in corporate environments",
-        "Windows Server and Linux systems administration",
-        "Ticket management through ServiceNow and monitoring tools",
-        "Equipment configuration, LAN networks and peripherals"
+        "Resolution of N1 and N2 technical incidents in corporate environments",
+        "Windows and Linux systems administration (Ubuntu, Debian, CentOS)",
+        "Office 365 support, ticket management with ServiceNow and SCCM"
       ],
       previousJob1: "IT Technician",
       previousJob1Company: "LACASADELPC | Reus, Spain | 2024",
@@ -127,9 +126,9 @@ export const translations = {
     },
     hero: {
       greeting: "👋 ¡Hola! Soy",
-      title: ["Luis Vanegas", "Desarrollador Fullstack", "Especialista en Ciberseguridad", "Ingeniero de Sistemas"],
-      subtitle: "Ingeniero de Sistemas | Especialista en Ciberseguridad | Desarrollador Fullstack",
-      description: "Apasionado por la tecnología, el desarrollo web y la seguridad informática. Con amplia experiencia en soporte técnico, administración de sistemas, gestión de infraestructura TI y ciberseguridad.",
+      title: ["Luis Ricardo Vanegas G.", "Ingeniero de Sistemas", "Máster en Desarrollo Fullstack", "Especialista en Ciberseguridad"],
+      subtitle: "Ing. Sistemas – Posgrado en Ciberseguridad – Desarrollo Fullstack",
+      description: "Ingeniero de Sistemas con formación de posgrado en Ciberseguridad y Máster en Desarrollo Web Fullstack. Experiencia en soporte técnico N1 y N2, administración de sistemas Linux y Windows, desarrollo frontend y backend con tecnologías modernas, y conocimientos avanzados en ciberseguridad.",
       contactMe: "Contáctame",
       viewProjects: "Ver proyectos",
     },
@@ -144,47 +143,50 @@ export const translations = {
       education: "Formación Académica",
       // Experiencias laborales
       currentJob: "Técnico Informático",
-      currentJobCompany: "ZAIDAN IT Solutions para LIDL | Tarragona, España | 2025",
+      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONA, ESPAÑA — 2025",
       currentJobTasks: [
-        "Resolución de incidencias N1 y N2 en entornos corporativos",
-        "Administración de Windows Server y sistemas Linux",
-        "Gestión de tickets mediante ServiceNow y herramientas de monitoreo",
-        "Configuración de equipos, redes LAN y periféricos"
+        "Resolución de incidencias técnicas N1 y N2 en entornos corporativos",
+        "Administración de sistemas Windows y Linux (Ubuntu, Debian, CentOS)",
+        "Soporte de Office 365, gestión de tickets con ServiceNow y SCCM"
       ],
       previousJob1: "Técnico Informático",
-      previousJob1Company: "LACASADELPC | Reus, España | 2024",
+      previousJob1Company: "LACASADELPC, REUS, ESPAÑA — 2024",
       previousJob1Tasks: [
-        "Diagnóstico y reparación de hardware (PCs, servidores)",
-        "Instalación y mantenimiento de entornos Linux y Windows",
-        "Soporte técnico personalizado y asesoría tecnológica a clientes"
+        "Diagnóstico y reparación de ordenadores y servidores",
+        "Mantenimiento y configuración de entornos Linux y Windows"
       ],
-      previousJob2: "Ingeniero de Soporte y Proyectos",
-      previousJob2Company: "SELECT US | Medellín, Colombia | 2024",
+      previousJob2: "Ingeniero de Soporte y Proyectos TI",
+      previousJob2Company: "SELECT US, MEDELLÍN COLOMBIA — 2024",
       previousJob2Tasks: [
-        "Implementación y soporte a sistemas biométricos ZKTeco",
-        "Gestión de proyectos TI y soporte a software de prenómina",
-        "Coordinación con clientes para solución de incidencias críticas"
+        "Realicé migraciones de servidores Windows y Linux, asegurando la continuidad operativa",
+        "Brindé soporte técnico a un sistema de prenómina propio, incluyendo gestión de incidencias",
+        "Configuré e integré múltiples dispositivos biométricos para control de acceso (ZKTeco)"
       ],
       previousJob3: "Analista de Soporte II",
-      previousJob3Company: "Teleperformance Colombia | Bogotá, Colombia | 2022 – 2024",
+      previousJob3Company: "TELEPERFORMANCE COLOMBIA, Colombia — 2022 - 2024",
       previousJob3Tasks: [
-        "Administración de Active Directory, Exchange y servidores Linux",
-        "Configuración de redes LAN y acceso VPN",
-        "Soporte técnico a plataformas de clientes internacionales"
+        "Soporte técnico N1 y N2 a plataformas de clientes",
+        "Administración de Active Directory y Exchange",
+        "Mantenimiento de servidores Linux, configuración de redes LAN/VPN",
+        "Gestión de cuentas corporativas y soporte remoto a usuarios"
       ],
       // Educación
-      education1: "Máster en Diseño y Desarrollo de Aplicaciones Web Full Stack",
-      education1School: "CIPSA, Barcelona",
+      education1: "Máster en Diseño y Desarrollo de Aplicaciones Web Fullstack",
+      education1School: "CIPSA, Barcelona, España",
       education1Status: "2025",
+      education1Description: "Desarrollé aplicaciones web completas desde el backend hasta el frontend. Utilicé tecnologías como Java, HTML, CSS, MySQL, y seguí metodologías ágiles como Scrum. También fortalecí habilidades en diseño visual y experiencia de usuario.",
       education2: "Bootcamp en Desarrollo Web Fullstack con Java",
-      education2School: "Tech Talent – Mas Carandell, España",
+      education2School: "Tech Talent, Reus, España",
       education2Status: "2025",
-      education3: "Especialización en Ciberseguridad",
+      education2Description: "Desarrollé aplicaciones interactivas utilizando TypeScript, React, JavaScript, HTML y CSS. Implementé APIs REST, lógica de frontend, modales, efectos de sonido, validaciones, y trabajé con herramientas como Vite y GitHub.",
+      education3: "Posgrado en Ciberseguridad",
       education3School: "Universidad Autónoma de Occidente, Cali – Colombia",
-      education3Status: "2025 (Finaliza)",
+      education3Status: "2024",
+      education3Description: "Estudié técnicas de pentesting, análisis de vulnerabilidades, hacking ético, gestión de incidentes, uso de firewalls y criptografía aplicada. Conocimientos sobre normativas ISO 27001 y prácticas de hardening de sistemas en entornos Linux y Windows.",
       education4: "Ingeniería de Sistemas",
-      education4School: "Universitaria de Colombia",
-      education4Status: "2022"
+      education4School: "Universitaria de Colombia – Bogotá",
+      education4Status: "2022",
+      education4Description: "Formación integral en programación (Python, PHP), administración de redes, bases de datos (SQL, MySQL), y sistemas operativos Linux y Windows. Participación en proyectos de TI aplicando metodologías de documentación, análisis y diseño de sistemas."
     },
     projects: {
       title: "Proyectos Destacados",

@@ -169,7 +169,7 @@ const ContactSection = () => {
                     <div>
                       <p className="font-medium text-slate-800 dark:text-white">Ubicación</p>
                       <p className="text-slate-600 dark:text-slate-300">
-                        Reus, Tarragona, España
+                        Tarragona, España
                       </p>
                     </div>
                   </li>
@@ -180,7 +180,7 @@ const ContactSection = () => {
                 <h3 className="text-xl font-semibold mb-6 text-slate-800 dark:text-white">Conéctate conmigo</h3>
                 <div className="flex gap-4">
                   <a 
-                    href="https://www.linkedin.com/in/luis-ricardo-vanegas-granados-a4061920a/" 
+                    href="https://www.linkedin.com/in/luisvanegasdev/" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="bg-white dark:bg-slate-700 hover-lift shadow-sm text-primary p-3 rounded-full border border-slate-200 dark:border-slate-600"
