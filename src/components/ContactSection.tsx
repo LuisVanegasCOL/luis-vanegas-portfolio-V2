@@ -1,45 +1,51 @@
 import { useState } from "react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
 import { useToast } from "@/components/ui/use-toast";
 import AnimatedSection from "@/components/ui/animated-section";
 import { trackContactFormSubmit } from "@/hooks/use-analytics";
+import { contactSchema, type ContactFormData } from "@/lib/contact-schema";
+import { EmailService } from "@/lib/email-service";
 
 const ContactSection = () => {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+    reset,
+  } = useForm<ContactFormData>({
+    resolver: zodResolver(contactSchema),
+  });
+
+  const onSubmit = async (data: ContactFormData) => {
     setIsSubmitting(true);
 
-    const formData = new FormData(e.currentTarget);
-    
     try {
-      const response = await fetch("https://formspree.io/f/xovdvvgj", {
-        method: "POST",
-        body: formData,
-        headers: {
-          'Accept': 'application/json'
-        }
-      });
-
-      if (response.ok) {
+      const result = await EmailService.sendEmail(data);
+      
+      if (result.success) {
         trackContactFormSubmit();
         toast({
-          title: "¡Mensaje enviado!",
-          description: "Gracias por contactarme. Te responderé lo antes posible.",
+          title: "¡Mensaje enviado exitosamente!",
+          description: result.message,
         });
-        e.currentTarget.reset();
+        reset();
       } else {
-        throw new Error('Error al enviar el mensaje');
+        throw new Error(result.message);
       }
     } catch (error) {
+      console.error('Error al enviar mensaje:', error);
       toast({
-        title: "Error",
-        description: "Hubo un problema al enviar tu mensaje. Por favor, inténtalo de nuevo.",
+        title: "Error al enviar mensaje",
+        description: error instanceof Error ? error.message : "Error desconocido. Por favor, inténtalo de nuevo o escríbeme directamente a contacto@luisvanegasdev.es",
         variant: "destructive",
       });
     } finally {
@@ -61,67 +67,96 @@ const ContactSection = () => {
         <div className="grid md:grid-cols-2 gap-12">
           <AnimatedSection delay={0.1}>
             <Card className="p-8 border-0 shadow-xl rounded-2xl bg-white dark:bg-slate-800 dark:shadow-slate-900/20">
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium mb-2 text-slate-700 dark:text-slate-300">
-                    Nombre
-                  </label>
+                  <Label htmlFor="name" className="text-slate-700 dark:text-slate-300">
+                    Nombre *
+                  </Label>
                   <Input
                     id="name"
-                    name="name"
-                    placeholder="Tu nombre"
-                    required
-                    className="rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white"
+                    {...register("name")}
+                    placeholder="Tu nombre completo"
+                    className={`rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white ${
+                      errors.name ? "border-red-500 focus:border-red-500" : ""
+                    }`}
                   />
+                  {errors.name && (
+                    <p className="text-red-500 text-sm mt-1">{errors.name.message}</p>
+                  )}
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium mb-2 text-slate-700 dark:text-slate-300">
-                    Email
-                  </label>
+                  <Label htmlFor="email" className="text-slate-700 dark:text-slate-300">
+                    Email *
+                  </Label>
                   <Input
                     id="email"
-                    name="email"
                     type="email"
+                    {...register("email")}
                     placeholder="tu@email.com"
-                    required
-                    className="rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white"
+                    className={`rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white ${
+                      errors.email ? "border-red-500 focus:border-red-500" : ""
+                    }`}
                   />
+                  {errors.email && (
+                    <p className="text-red-500 text-sm mt-1">{errors.email.message}</p>
+                  )}
                 </div>
 
                 <div>
-                  <label htmlFor="subject" className="block text-sm font-medium mb-2 text-slate-700 dark:text-slate-300">
+                  <Label htmlFor="subject" className="text-slate-700 dark:text-slate-300">
                     Asunto
-                  </label>
+                  </Label>
                   <Input
                     id="subject"
-                    name="subject"
-                    placeholder="Asunto del mensaje"
-                    required
-                    className="rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white"
+                    {...register("subject")}
+                    placeholder="Asunto del mensaje (opcional)"
+                    className={`rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white ${
+                      errors.subject ? "border-red-500 focus:border-red-500" : ""
+                    }`}
                   />
+                  {errors.subject && (
+                    <p className="text-red-500 text-sm mt-1">{errors.subject.message}</p>
+                  )}
                 </div>
 
                 <div>
-                  <label htmlFor="message" className="block text-sm font-medium mb-2 text-slate-700 dark:text-slate-300">
-                    Mensaje
-                  </label>
+                  <Label htmlFor="message" className="text-slate-700 dark:text-slate-300">
+                    Mensaje *
+                  </Label>
                   <Textarea
                     id="message"
-                    name="message"
-                    placeholder="Escribe tu mensaje aquí..."
+                    {...register("message")}
+                    placeholder="Escribe tu mensaje aquí... (mínimo 10 caracteres)"
                     rows={5}
-                    required
-                    className="rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white"
+                    className={`rounded-lg border-slate-200 dark:border-slate-600 focus:border-primary dark:bg-slate-700 dark:text-white ${
+                      errors.message ? "border-red-500 focus:border-red-500" : ""
+                    }`}
                   />
+                  {errors.message && (
+                    <p className="text-red-500 text-sm mt-1">{errors.message.message}</p>
+                  )}
                 </div>
 
                 <Button 
                   type="submit" 
-                  className="w-full bg-primary hover:bg-primary/90 rounded-lg py-6"
+                  className="w-full bg-primary hover:bg-primary/90 rounded-lg py-6 text-white font-semibold"
                   disabled={isSubmitting}
                 >
-                  {isSubmitting ? "Enviando..." : "Enviar mensaje"}
+                  {isSubmitting ? (
+                    <div className="flex items-center gap-2">
+                      <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
+                      Enviando mensaje...
+                    </div>
+                  ) : (
+                    <div className="flex items-center gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="m22 2-7 20-4-9-9-4Z"/>
+                        <path d="M22 2 11 13"/>
+                      </svg>
+                      Enviar mensaje
+                    </div>
+                  )}
                 </Button>
               </form>
             </Card>
@@ -141,8 +176,8 @@ const ContactSection = () => {
                     </div>
                     <div>
                       <p className="font-medium text-slate-800 dark:text-white">Email</p>
-                      <a href="mailto:luisvanegraes@gmail.com" className="text-slate-600 dark:text-slate-300 hover:text-primary">
-                        luisvanegraes@gmail.com
+                      <a href="mailto:contacto@luisvanegasdev.es" className="text-slate-600 dark:text-slate-300 hover:text-primary">
+                        contacto@luisvanegasdev.es
                       </a>
                     </div>
                   </li>

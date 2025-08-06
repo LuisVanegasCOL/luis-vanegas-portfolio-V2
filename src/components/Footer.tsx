@@ -69,7 +69,7 @@ const Footer = () => {
                     <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                   </svg>
                 </div>
-                luisvanegraes@gmail.com
+                contacto@luisvanegasdev.es
               </li>
               <li className="flex items-center gap-3 text-slate-300">
                 <div className="text-primary">

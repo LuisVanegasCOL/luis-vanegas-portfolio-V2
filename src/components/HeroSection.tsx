@@ -91,7 +91,7 @@ const HeroSection = () => {
               </svg>
             </a>
             <a 
-              href="mailto:luisvanegraes@gmail.com" 
+              href="mailto:contacto@luisvanegasdev.es" 
               className="bg-white dark:bg-slate-800 p-3 rounded-full shadow-sm border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary/30 transition-all duration-300 hover:scale-110"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail">
