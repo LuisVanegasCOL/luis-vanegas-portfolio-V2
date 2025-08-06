@@ -37,7 +37,11 @@ const ProjectCard = ({
           src={imageUrl} 
           alt={title}
           className="w-full h-full object-cover"
-          animate={{ scale: isHovered ? 1.05 : 1 }}
+          animate={{ 
+            scale: isHovered 
+              ? (title === "EcoHuella" ? 1.6 : 1.05) 
+              : (title === "EcoHuella" ? 1.5 : 1)
+          }}
           transition={{ duration: 0.5 }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300"></div>

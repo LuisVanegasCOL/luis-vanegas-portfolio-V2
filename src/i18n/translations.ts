@@ -75,6 +75,7 @@ export const translations = {
       viewProject: "View Project",
       description: "Here is a selection of my most recent and notable projects. Each one represents different aspects of my skills and experience in development.",
       // Proyectos específicos
+      ecohuella: "Modern fullstack web application to calculate, visualize and reduce your water and energy footprint. Includes gamification, personalized recommendations, advanced admin panel and ecological chatbot with local AI (Ollama). System of 43 automatic achievements, 4 supported languages and PWA.",
       moneyTracker: "Modern web application for personal finance management with interactive dashboard, real-time charts and glassmorphism design. Includes secure authentication and database for income and expense tracking.",
       hibridoTatto: "Modern web application for a tattoo studio, built with React, TypeScript and Vite. Includes appointment management system, work gallery and responsive design.",
       sistemCity: "Corporate website for a computer maintenance and repair company. Includes technical support services, hardware repair, software installation and personalized technology consulting.",
@@ -193,6 +194,7 @@ export const translations = {
       // Proyectos específicos
       moneyTracker: "Aplicación web moderna para gestión de finanzas personales con dashboard interactivo, gráficos en tiempo real y diseño glassmorphism. Incluye autenticación segura y base de datos para seguimiento de ingresos y gastos.",
       hibridoTatto: "Aplicación web moderna para un estudio de tatuajes, construida con React, TypeScript y Vite. Incluye sistema de gestión de citas, galería de trabajos y diseño responsivo.",
+      ecohuella: "Aplicación web fullstack moderna para calcular, visualizar y reducir tu huella hídrica y energética. Incluye gamificación, recomendaciones personalizadas, panel de administración avanzado y chatbot ecológico con IA local (Ollama). Sistema de 43 logros automáticos, 4 idiomas soportados y PWA.",
       sistemCity: "Página web corporativa para una empresa de mantenimiento y reparación de ordenadores. Incluye servicios de soporte técnico, reparación de hardware, instalación de software y asesoría tecnológica personalizada.",
       simpsons: "App web para visualizar personajes de Los Simpsons con filtros avanzados.",
       pingPong: "Aplicación web completa para la gestión de torneos y partidos de ping pong. Incluye sistema de rankings, gestión de jugadores y estadísticas en tiempo real.",
@@ -307,6 +309,7 @@ export const translations = {
       viewProject: "Veure Projecte",
       description: "Aquí hi ha una selecció dels meus projectes més recents i destacats. Cadascun representa diferents aspectes de les meves habilitats i experiència en desenvolupament.",
       // Proyectos específicos
+      ecohuella: "Aplicació web fullstack moderna per calcular, visualitzar i reduir la teva petjada hídrica i energètica. Inclou gamificació, recomanacions personalitzades, panell d'administració avançat i chatbot ecològic amb IA local (Ollama). Sistema de 43 assoliments automàtics, 4 idiomes suportats i PWA.",
       moneyTracker: "Aplicació web moderna per a la gestió de finances personals amb dashboard interactiu, gràfics en temps real i disseny glassmorphism. Inclou autenticació segura i base de dades per al seguiment d'ingressos i despeses.",
       hibridoTatto: "Aplicació web moderna per a un estudi de tatuatges, construïda amb React, TypeScript i Vite. Inclou sistema de gestió de cites, galeria de treballs i disseny responsiu.",
       sistemCity: "Pàgina web corporativa per a una empresa de manteniment i reparació d'ordinadors. Inclou serveis de suport tècnic, reparació de maquinari, instal·lació de programari i assessoria tecnològica personalitzada.",
@@ -423,6 +426,7 @@ export const translations = {
       viewProject: "Voir le projet",
       description: "Voici une sélection de mes projets les plus récents et remarquables. Chacun représente différents aspects de mes compétences et expérience en développement.",
       // Proyectos específicos
+      ecohuella: "Application web fullstack moderne pour calculer, visualiser et réduire votre empreinte hydrique et énergétique. Inclut la gamification, des recommandations personnalisées, un panneau d'administration avancé et un chatbot écologique avec IA locale (Ollama). Système de 43 réalisations automatiques, 4 langues supportées et PWA.",
       moneyTracker: "Application web moderne pour la gestion des finances personnelles avec tableau de bord interactif, graphiques en temps réel et design glassmorphism. Inclut une authentification sécurisée et une base de données pour le suivi des revenus et dépenses.",
       hibridoTatto: "Application web moderne pour un studio de tatouage, construite avec React, TypeScript et Vite. Inclut un système de gestion de rendez-vous, galerie de travaux et design responsive.",
       sistemCity: "Site web corporatif pour une entreprise de maintenance et réparation d'ordinateurs. Inclut des services de support technique, réparation de matériel, installation de logiciels et conseil technologique personnalisé.",

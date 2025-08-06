@@ -7,6 +7,15 @@ const ProjectsSection = () => {
   
   const projects = [
     {
+      title: "EcoHuella",
+      description: t("projects", "ecohuella"),
+      technologies: ["React 18", "TypeScript", "Spring Boot", "Java 17", "MySQL", "Ollama", "JWT", "PWA"],
+      liveUrl: "", // Si tienes un enlace demo, colócalo aquí
+      githubUrl: "https://github.com/LuisVanegasCOL/EcoHuella",
+      year: "2025",
+      imageUrl: "/eCOHUELLA.png"
+    },
+    {
       title: "Marketplace Tarragona",
       description: t("projects", "marketplaceTarragona"),
       technologies: ["React 18", "TypeScript", "Tailwind CSS", "Flask", "Python", "MySQL", "Ollama", "Power BI"],
