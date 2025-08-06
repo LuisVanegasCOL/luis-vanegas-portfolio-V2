@@ -4,6 +4,8 @@ import { Badge } from "@/components/ui/badge";
 import { motion } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import { useTranslations } from "@/hooks/use-translations";
+import { trackProjectView } from "@/hooks/use-analytics";
+import OptimizedImage from "./OptimizedImage";
 
 interface ProjectCardProps {
   title: string;
@@ -33,17 +35,22 @@ const ProjectCard = ({
     <Card className="overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 transition-shadow duration-300 h-full flex flex-col shadow-sm hover:shadow-xl">
       <div className="relative h-48 w-full overflow-hidden bg-slate-100 dark:bg-slate-700">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background/20"></div>
-        <motion.img 
-          src={imageUrl} 
-          alt={title}
-          className="w-full h-full object-cover"
+        <motion.div
           animate={{ 
             scale: isHovered 
               ? (title === "EcoHuella" ? 1.6 : 1.05) 
               : (title === "EcoHuella" ? 1.5 : 1)
           }}
           transition={{ duration: 0.5 }}
-        />
+          className="w-full h-full"
+        >
+          <OptimizedImage 
+            src={imageUrl} 
+            alt={title}
+            className="w-full h-full object-cover"
+            priority={isFeatured}
+          />
+        </motion.div>
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
         {isFeatured && (
           <div className="absolute top-4 right-4 z-10">
@@ -84,6 +91,7 @@ const ProjectCard = ({
               target="_blank" 
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 w-full"
+              onClick={() => trackProjectView(`${title} - Live Demo`)}
             >
               {t("projects", "viewDemo")}
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-external-link">
@@ -100,6 +108,7 @@ const ProjectCard = ({
             target="_blank" 
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 w-full"
+            onClick={() => trackProjectView(`${title} - GitHub`)}
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-github">
               <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>

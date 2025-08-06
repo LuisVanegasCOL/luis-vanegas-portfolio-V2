@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/components/ui/use-toast";
 import AnimatedSection from "@/components/ui/animated-section";
+import { trackContactFormSubmit } from "@/hooks/use-analytics";
 
 const ContactSection = () => {
   const { toast } = useToast();
@@ -26,6 +27,7 @@ const ContactSection = () => {
       });
 
       if (response.ok) {
+        trackContactFormSubmit();
         toast({
           title: "¡Mensaje enviado!",
           description: "Gracias por contactarme. Te responderé lo antes posible.",
