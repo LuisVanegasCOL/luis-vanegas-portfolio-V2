@@ -42,12 +42,12 @@ const ProjectCard = ({
               : (title === "EcoHuella" ? 1.5 : 1)
           }}
           transition={{ duration: 0.5 }}
-          className="w-full h-full"
+          className="w-full h-full flex items-center justify-center p-2"
         >
           <OptimizedImage 
             src={imageUrl} 
             alt={title}
-            className="w-full h-full object-cover"
+            className="max-w-full max-h-full object-contain object-center"
             priority={isFeatured}
           />
         </motion.div>
