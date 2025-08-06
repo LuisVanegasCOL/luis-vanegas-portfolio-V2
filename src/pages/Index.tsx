@@ -21,6 +21,17 @@ const Index = () => {
       <main>
         <HeroSection />
         
+        {/* 1. Proyectos Destacados */}
+        <AnimatedSection delay={0.1}>
+          <ProjectsSection />
+        </AnimatedSection>
+        
+        {/* 2. Tecnologías y Habilidades */}
+        <AnimatedSection delay={0.1}>
+          <SkillsSection />
+        </AnimatedSection>
+        
+        {/* 3. Resumen Profesional */}
         <motion.div 
           className="bg-slate-50 dark:bg-slate-900"
           initial={{ opacity: 0 }}
@@ -32,14 +43,7 @@ const Index = () => {
           </AnimatedSection>
         </motion.div>
         
-        <AnimatedSection delay={0.1}>
-          <ProjectsSection />
-        </AnimatedSection>
-        
-        <AnimatedSection delay={0.1}>
-          <SkillsSection />
-        </AnimatedSection>
-        
+        {/* 4. Contacto */}
         <ContactSection />
       </main>
       <Footer />

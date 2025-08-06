@@ -41,11 +41,6 @@ const Header = () => {
               </a>
             </li>
             <li>
-              <a href="#resume" className="text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors">
-                {t("header", "resume")}
-              </a>
-            </li>
-            <li>
               <a href="#projects" className="text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors">
                 {t("header", "projects")}
               </a>
@@ -53,6 +48,11 @@ const Header = () => {
             <li>
               <a href="#skills" className="text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors">
                 {t("header", "skills")}
+              </a>
+            </li>
+            <li>
+              <a href="#resume" className="text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors">
+                {t("header", "resume")}
               </a>
             </li>
             <li>
@@ -124,15 +124,6 @@ const Header = () => {
               </li>
               <li>
                 <a
-                  href="#resume"
-                  className="block py-2 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  {t("header", "resume")}
-                </a>
-              </li>
-              <li>
-                <a
                   href="#projects"
                   className="block py-2 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors"
                   onClick={() => setMobileMenuOpen(false)}
@@ -147,6 +138,15 @@ const Header = () => {
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {t("header", "skills")}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#resume"
+                  className="block py-2 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {t("header", "resume")}
                 </a>
               </li>
               <li>
