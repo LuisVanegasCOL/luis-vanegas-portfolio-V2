@@ -11,7 +11,7 @@ export const translations = {
     hero: {
       greeting: "👋 Hello! I'm",
       title: ["Luis Ricardo Vanegas G.", "Fullstack Developer", "React & Spring Boot Specialist", "Systems Engineer"],
-      subtitle: "Fullstack Developer | React + Spring Boot + MySQL | Cybersecurity",
+      subtitle: "Systems Engineer – Cybersecurity Postgraduate – Fullstack Development",
       description: "🚀 Fullstack Developer with complete tech stack: React 18 + TypeScript + Spring Boot + MySQL. I build scalable web applications from scratch to production. Unique combination: solid N1/N2 technical support experience + modern development + advanced cybersecurity knowledge. Real deployed projects, robust REST APIs and secure architectures. Systems Engineer + Fullstack Master's + Cybersecurity Postgraduate.",
       contactMe: "Contact Me",
       viewProjects: "View Projects",
@@ -127,7 +127,7 @@ export const translations = {
     hero: {
       greeting: "👋 ¡Hola! Soy",
           title: ["Luis Ricardo Vanegas G.", "Desarrollador Fullstack", "Especialista en React & Spring Boot", "Ingeniero de Sistemas"],
-    subtitle: "Desarrollador Fullstack | React + Spring Boot + MySQL | Ciberseguridad",
+    subtitle: "Ing. Sistemas – Posgrado en Ciberseguridad – Desarrollo Fullstack",
     description: "🚀 Desarrollador Fullstack con stack técnico completo: React 18 + TypeScript + Spring Boot + MySQL. Creo aplicaciones web escalables desde cero hasta producción. Combinación única: sólida experiencia en soporte técnico N1/N2 + desarrollo moderno + conocimientos avanzados en ciberseguridad. Proyectos reales desplegados, APIs REST robustas y arquitecturas seguras. Ingeniero de Sistemas + Máster Fullstack + Posgrado en Ciberseguridad.",
       contactMe: "Contáctame",
       viewProjects: "Ver proyectos",
@@ -247,7 +247,7 @@ export const translations = {
     hero: {
       greeting: "👋 Hola! Sóc",
       title: ["Luis Ricardo Vanegas G.", "Desenvolupador Fullstack", "Especialista en React & Spring Boot", "Enginyer de Sistemes"],
-      subtitle: "Desenvolupador Fullstack | React + Spring Boot + MySQL | Ciberseguretat",
+      subtitle: "Eng. Sistemes – Postgrau en Ciberseguretat – Desenvolupament Fullstack",
       description: "🚀 Desenvolupador Fullstack amb stack tècnic complet: React 18 + TypeScript + Spring Boot + MySQL. Creo aplicacions web escalables des de zero fins a producció. Combinació única: sòlida experiència en suport tècnic N1/N2 + desenvolupament modern + coneixements avançats en ciberseguretat. Projectes reals desplegats, APIs REST robustes i arquitectures segures. Enginyer de Sistemes + Màster Fullstack + Postgrau en Ciberseguretat.",
       contactMe: "Contacta'm",
       viewProjects: "Veure projectes",
@@ -367,7 +367,7 @@ export const translations = {
     hero: {
       greeting: "👋 Bonjour! Je suis",
       title: ["Luis Ricardo Vanegas G.", "Développeur Fullstack", "Spécialiste React & Spring Boot", "Ingénieur Systèmes"],
-      subtitle: "Développeur Fullstack | React + Spring Boot + MySQL | Cybersécurité",
+      subtitle: "Ing. Systèmes – Post-diplôme Cybersécurité – Développement Fullstack",
       description: "🚀 Développeur Fullstack avec stack technique complet: React 18 + TypeScript + Spring Boot + MySQL. Je crée des applications web évolutives de zéro à la production. Combinaison unique: solide expérience en support technique N1/N2 + développement moderne + connaissances avancées en cybersécurité. Projets réels déployés, APIs REST robustes et architectures sécurisées. Ingénieur Systèmes + Master Fullstack + Post-diplôme en Cybersécurité.",
       contactMe: "Contactez-moi",
       viewProjects: "Voir les projets",
