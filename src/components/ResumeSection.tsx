@@ -149,6 +149,9 @@ const ResumeSection = () => {
                     {t("resume", "education1School")}
                   </span>
                 </p>
+                <p className="text-slate-600 dark:text-slate-400 mb-3 text-sm">
+                  {t("resume", "education1Description")}
+                </p>
                 <Badge variant="outline" className="border-purple-200 text-purple-700 dark:border-purple-400 dark:text-purple-300">
                   {t("resume", "education1Status")}
                 </Badge>
@@ -172,6 +175,9 @@ const ResumeSection = () => {
                     </svg>
                     {t("resume", "education2School")}
                   </span>
+                </p>
+                <p className="text-slate-600 dark:text-slate-400 mb-3 text-sm">
+                  {t("resume", "education2Description")}
                 </p>
                 <Badge variant="outline" className="border-purple-200 text-purple-700 dark:border-purple-400 dark:text-purple-300">
                   {t("resume", "education2Status")}
@@ -197,6 +203,9 @@ const ResumeSection = () => {
                     {t("resume", "education3School")}
                   </span>
                 </p>
+                <p className="text-slate-600 dark:text-slate-400 mb-3 text-sm">
+                  {t("resume", "education3Description")}
+                </p>
                 <Badge variant="outline" className="border-yellow-200 text-yellow-700 dark:border-yellow-400 dark:text-yellow-300">
                   {t("resume", "education3Status")}
                 </Badge>
@@ -220,6 +229,9 @@ const ResumeSection = () => {
                     </svg>
                     {t("resume", "education4School")}
                   </span>
+                </p>
+                <p className="text-slate-600 dark:text-slate-400 mb-3 text-sm">
+                  {t("resume", "education4Description")}
                 </p>
                 <Badge variant="outline" className="border-green-200 text-green-700 dark:border-green-400 dark:text-green-300">
                   {t("resume", "education4Status")}

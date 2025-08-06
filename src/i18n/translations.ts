@@ -246,9 +246,9 @@ export const translations = {
     },
     hero: {
       greeting: "👋 Hola! Sóc",
-      title: ["Luis Vanegas", "Desenvolupador Fullstack", "Especialista en Ciberseguretat", "Enginyer de Sistemes"],
-      subtitle: "Enginyer de Sistemes | Especialista en Ciberseguretat | Desenvolupador Fullstack",
-      description: "Apassionat per la tecnologia, el desenvolupament web i la seguretat informàtica. Amb àmplia experiència en suport tècnic, administració de sistemes, gestió d'infraestructura TI i ciberseguretat.",
+      title: ["Luis Ricardo Vanegas G.", "Enginyer de Sistemes", "Màster en Desenvolupament Fullstack", "Especialista en Ciberseguretat"],
+      subtitle: "Eng. Sistemes – Postgrau en Ciberseguretat – Desenvolupament Fullstack",
+      description: "Enginyer de Sistemes amb formació de postgrau en Ciberseguretat i Màster en Desenvolupament Web Fullstack. Experiència en suport tècnic N1 i N2, administració de sistemes Linux i Windows, desenvolupament frontend i backend amb tecnologies modernes, i coneixements avançats en ciberseguretat.",
       contactMe: "Contacta'm",
       viewProjects: "Veure projectes",
     },
@@ -261,49 +261,52 @@ export const translations = {
       viewResume: "Veure Currículum",
       workExperience: "Experiència Laboral",
       education: "Formació Acadèmica",
-      // Experiencies laborals
+      // Experiències laborals
       currentJob: "Tècnic Informàtic",
-      currentJobCompany: "ZAIDAN IT Solutions per LIDL | Tarragona, Espanya | 2025",
+      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONA, ESPANYA — 2025",
       currentJobTasks: [
-        "Resolució d'incidències N1 i N2 en entorns corporatius",
-        "Administració de Windows Server i sistemes Linux",
-        "Gestió de tiquets mitjançant ServiceNow i eines de monitoratge",
-        "Configuració d'equips, xarxes LAN i perifèrics"
+        "Resolució d'incidències tècniques N1 i N2 en entorns corporatius",
+        "Administració de sistemes Windows i Linux (Ubuntu, Debian, CentOS)",
+        "Suport d'Office 365, gestió de tiquets amb ServiceNow i SCCM"
       ],
       previousJob1: "Tècnic Informàtic",
-      previousJob1Company: "LACASADELPC | Reus, Espanya | 2024",
+      previousJob1Company: "LACASADELPC, REUS, ESPANYA — 2024",
       previousJob1Tasks: [
-        "Diagnòstic i reparació de maquinari (PCs, servidors)",
-        "Instal·lació i manteniment d'entorns Linux i Windows",
-        "Suport tècnic personalitzat i assessoria tecnològica a clients"
+        "Diagnòstic i reparació d'ordinadors i servidors",
+        "Manteniment i configuració d'entorns Linux i Windows"
       ],
-      previousJob2: "Enginyer de Suport i Projectes",
-      previousJob2Company: "SELECT US | Medellín, Colòmbia | 2024",
+      previousJob2: "Enginyer de Suport i Projectes TI",
+      previousJob2Company: "SELECT US, MEDELLÍN COLÒMBIA — 2024",
       previousJob2Tasks: [
-        "Implementació i suport a sistemes biomètrics ZKTeco",
-        "Gestió de projectes TI i suport a programari de prenòmina",
-        "Coordinació amb clients per a la solució d'incidències crítiques"
+        "Vaig realitzar migracions de servidors Windows i Linux, assegurant la continuïtat operativa",
+        "Vaig brindar suport tècnic a un sistema de prenòmina propi, incloent gestió d'incidències",
+        "Vaig configurar i integrar múltiples dispositius biomètrics per al control d'accés (ZKTeco)"
       ],
       previousJob3: "Analista de Suport II",
-      previousJob3Company: "Teleperformance Colombia | Bogotà, Colòmbia | 2022 – 2024",
+      previousJob3Company: "TELEPERFORMANCE COLOMBIA, Colòmbia — 2022 - 2024",
       previousJob3Tasks: [
-        "Administració d'Active Directory, Exchange i servidors Linux",
-        "Configuració de xarxes LAN i accés VPN",
-        "Suport tècnic a plataformes de clients internacionals"
+        "Suport tècnic N1 i N2 a plataformes de clients",
+        "Administració d'Active Directory i Exchange",
+        "Manteniment de servidors Linux, configuració de xarxes LAN/VPN",
+        "Gestió de comptes corporatives i suport remot a usuaris"
       ],
-      // Educación
-      education1: "Màster en Disseny i Desenvolupament d'Aplicacions Web Full Stack",
-      education1School: "CIPSA, Barcelona",
+      // Educació
+      education1: "Màster en Disseny i Desenvolupament d'Aplicacions Web Fullstack",
+      education1School: "CIPSA, Barcelona, Espanya",
       education1Status: "2025",
+      education1Description: "Vaig desenvolupar aplicacions web completes des del backend fins al frontend. Vaig utilitzar tecnologies com Java, HTML, CSS, MySQL, i vaig seguir metodologies àgils com Scrum. També vaig enfortir habilitats en disseny visual i experiència d'usuari.",
       education2: "Bootcamp en Desenvolupament Web Fullstack amb Java",
-      education2School: "Tech Talent – Mas Carandell, Espanya",
+      education2School: "Tech Talent, Reus, Espanya",
       education2Status: "2025",
-      education3: "Especialització en Ciberseguretat",
-      education3School: "Universidad Autónoma de Occidente, Cali – Colòmbia",
-      education3Status: "2025 (Finalitza)",
+      education2Description: "Vaig desenvolupar aplicacions interactives utilitzant TypeScript, React, JavaScript, HTML i CSS. Vaig implementar APIs REST, lògica de frontend, modals, efectes de so, validacions, i vaig treballar amb eines com Vite i GitHub.",
+      education3: "Postgrau en Ciberseguretat",
+      education3School: "Universitat Autònoma d'Occident, Cali – Colòmbia",
+      education3Status: "2024",
+      education3Description: "Vaig estudiar tècniques de pentesting, anàlisi de vulnerabilitats, hacking ètic, gestió d'incidents, ús de firewalls i criptografia aplicada. Coneixements sobre normatives ISO 27001 i pràctiques de hardening de sistemes en entorns Linux i Windows.",
       education4: "Enginyeria de Sistemes",
-      education4School: "Universitaria de Colombia",
-      education4Status: "2022"
+      education4School: "Universitaria de Colombia – Bogotà",
+      education4Status: "2022",
+      education4Description: "Formació integral en programació (Python, PHP), administració de xarxes, bases de dades (SQL, MySQL), i sistemes operatius Linux i Windows. Participació en projectes de TI aplicant metodologies de documentació, anàlisi i disseny de sistemes."
     },
     projects: {
       title: "Projectes Destacats",
@@ -363,9 +366,9 @@ export const translations = {
     },
     hero: {
       greeting: "👋 Bonjour! Je suis",
-      title: ["Luis Vanegas", "Développeur Fullstack", "Spécialiste en Cybersécurité", "Ingénieur Systèmes"],
-      subtitle: "Ingénieur Systèmes | Spécialiste en Cybersécurité | Développeur Fullstack",
-      description: "Passionné par la technologie, le développement web et la sécurité informatique. Avec une vaste expérience en support technique, administration de systèmes, gestion d'infrastructure IT et cybersécurité.",
+      title: ["Luis Ricardo Vanegas G.", "Ingénieur Systèmes", "Master en Développement Fullstack", "Spécialiste en Cybersécurité"],
+      subtitle: "Ing. Systèmes – Post-diplôme en Cybersécurité – Développement Fullstack",
+      description: "Ingénieur Systèmes avec formation post-diplôme en Cybersécurité et Master en Développement Web Fullstack. Expérience en support technique N1 et N2, administration de systèmes Linux et Windows, développement frontend et backend avec technologies modernes, et connaissances avancées en cybersécurité.",
       contactMe: "Contactez-moi",
       viewProjects: "Voir les projets",
     },
@@ -378,49 +381,52 @@ export const translations = {
       viewResume: "Voir CV",
       workExperience: "Expérience Professionnelle",
       education: "Formation Académique",
-      // Experiencias laborales
+      // Expérience professionnelle
       currentJob: "Technicien Informatique",
-      currentJobCompany: "ZAIDAN IT Solutions pour LIDL | Tarragone, Espagne | 2025",
+      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONE, ESPAGNE — 2025",
       currentJobTasks: [
-        "Résolution d'incidents N1 et N2 dans des environnements corporatifs",
-        "Administration de Windows Server et systèmes Linux",
-        "Gestion de tickets via ServiceNow et outils de surveillance",
-        "Configuration d'équipements, réseaux LAN et périphériques"
+        "Résolution d'incidents techniques N1 et N2 dans des environnements corporatifs",
+        "Administration de systèmes Windows et Linux (Ubuntu, Debian, CentOS)",
+        "Support Office 365, gestion de tickets avec ServiceNow et SCCM"
       ],
       previousJob1: "Technicien Informatique",
-      previousJob1Company: "LACASADELPC | Reus, Espagne | 2024",
+      previousJob1Company: "LACASADELPC, REUS, ESPAGNE — 2024",
       previousJob1Tasks: [
-        "Diagnostic et réparation de matériel (PCs, serveurs)",
-        "Installation et maintenance d'environnements Linux et Windows",
-        "Support technique personnalisé et conseil technologique aux clients"
+        "Diagnostic et réparation d'ordinateurs et serveurs",
+        "Maintenance et configuration d'environnements Linux et Windows"
       ],
-      previousJob2: "Ingénieur Support et Projets",
-      previousJob2Company: "SELECT US | Medellín, Colombie | 2024",
+      previousJob2: "Ingénieur Support et Projets IT",
+      previousJob2Company: "SELECT US, MEDELLÍN COLOMBIE — 2024",
       previousJob2Tasks: [
-        "Implémentation et support de systèmes biométriques ZKTeco",
-        "Gestion de projets IT et support logiciel de paie",
-        "Coordination avec les clients pour la résolution d'incidents critiques"
+        "J'ai réalisé des migrations de serveurs Windows et Linux, assurant la continuité opérationnelle",
+        "J'ai fourni un support technique à un système de paie propriétaire, incluant la gestion d'incidents",
+        "J'ai configuré et intégré plusieurs dispositifs biométriques pour le contrôle d'accès (ZKTeco)"
       ],
       previousJob3: "Analyste Support II",
-      previousJob3Company: "Teleperformance Colombia | Bogotá, Colombie | 2022 – 2024",
+      previousJob3Company: "TELEPERFORMANCE COLOMBIA, Colombie — 2022 - 2024",
       previousJob3Tasks: [
-        "Administration d'Active Directory, Exchange et serveurs Linux",
-        "Configuration de réseaux LAN et accès VPN",
-        "Support technique pour plateformes de clients internationaux"
+        "Support technique N1 et N2 pour plateformes clients",
+        "Administration d'Active Directory et Exchange",
+        "Maintenance de serveurs Linux, configuration de réseaux LAN/VPN",
+        "Gestion de comptes corporatifs et support à distance aux utilisateurs"
       ],
-      // Educación
-      education1: "Master en Conception et Développement d'Applications Web Full Stack",
-      education1School: "CIPSA, Barcelone",
-      education1Status: "2025 (En cours)",
+      // Éducation
+      education1: "Master en Conception et Développement d'Applications Web Fullstack",
+      education1School: "CIPSA, Barcelone, Espagne",
+      education1Status: "2025",
+      education1Description: "J'ai développé des applications web complètes du backend au frontend. J'ai utilisé des technologies comme Java, HTML, CSS, MySQL, et j'ai suivi des méthodologies agiles comme Scrum. J'ai également renforcé mes compétences en design visuel et expérience utilisateur.",
       education2: "Bootcamp en Développement Web Fullstack avec Java",
-      education2School: "Tech Talent – Mas Carandell, Espagne",
-      education2Status: "2025 (En cours)",
-      education3: "Spécialisation en Cybersécurité",
-      education3School: "Universidad Autónoma de Occidente, Cali – Colombie",
-      education3Status: "2025 (Se termine)",
+      education2School: "Tech Talent, Reus, Espagne",
+      education2Status: "2025",
+      education2Description: "J'ai développé des applications interactives en utilisant TypeScript, React, JavaScript, HTML et CSS. J'ai implémenté des APIs REST, logique frontend, modaux, effets sonores, validations, et j'ai travaillé avec des outils comme Vite et GitHub.",
+      education3: "Post-diplôme en Cybersécurité",
+      education3School: "Université Autonome d'Occident, Cali – Colombie",
+      education3Status: "2024",
+      education3Description: "J'ai étudié les techniques de pentesting, analyse de vulnérabilités, hacking éthique, gestion d'incidents, utilisation de firewalls et cryptographie appliquée. Connaissances des normes ISO 27001 et pratiques de durcissement de systèmes dans des environnements Linux et Windows.",
       education4: "Ingénierie des Systèmes",
-      education4School: "Universitaria de Colombia",
-      education4Status: "2022"
+      education4School: "Universitaria de Colombia – Bogotá",
+      education4Status: "2022",
+      education4Description: "Formation intégrale en programmation (Python, PHP), administration de réseaux, bases de données (SQL, MySQL), et systèmes d'exploitation Linux et Windows. Participation à des projets IT appliquant des méthodologies de documentation, analyse et conception de systèmes."
     },
     projects: {
       title: "Projets en Vedette",

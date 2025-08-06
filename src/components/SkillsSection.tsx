@@ -62,29 +62,48 @@ const SkillsSection = () => {
 
   // Ciberseguridad & Pentesting
   const securitySkills = [
-    { name: "Kali Linux", icon: <FaReact className="text-[#557C94]" /> },
-    { name: "Wireshark", icon: <FaReact className="text-[#1679A7]" /> },
-    { name: "Burp Suite", icon: <FaReact className="text-[#FF6F00]" /> },
-    { name: "Nmap", icon: <FaReact className="text-[#214478]" /> },
-    { name: "Aircrack-ng", icon: <FaReact className="text-black dark:text-white" /> },
-    { name: "Wifite", icon: <FaReact className="text-[#3B3B3B]" /> },
-    { name: "HackTheBox", icon: <FaReact className="text-[#9FEF00]" /> },
+    { name: "Pentesting", icon: <FaShieldAlt className="text-red-500" /> },
+    { name: "Hacking Ético", icon: <FaShieldAlt className="text-orange-500" /> },
+    { name: "ISO 27001", icon: <FaShieldAlt className="text-blue-500" /> },
+    { name: "Análisis Vulnerabilidades", icon: <FaShieldAlt className="text-purple-500" /> },
+    { name: "Gestión Incidentes", icon: <FaShieldAlt className="text-green-500" /> },
+    { name: "Firewalls", icon: <FaShieldAlt className="text-orange-600" /> },
+    { name: "Criptografía", icon: <FaShieldAlt className="text-indigo-500" /> },
+    { name: "Hardening Sistemas", icon: <FaShieldAlt className="text-red-600" /> },
   ];
 
   // Herramientas de Desarrollo y DevOps
   const devOpsSkills = [
     { name: "Git", icon: <FaGitAlt className="text-orange-500" /> },
     { name: "GitHub", icon: <FaGithub className="text-gray-800 dark:text-gray-300" /> },
+    { name: "ServiceNow", icon: <FaTools className="text-blue-600" /> },
+    { name: "SCCM", icon: <FaTools className="text-purple-600" /> },
+    { name: "Office 365", icon: <FaTools className="text-orange-500" /> },
+    { name: "Active Directory", icon: <FaTools className="text-blue-700" /> },
+    { name: "Exchange", icon: <FaTools className="text-blue-500" /> },
+    { name: "ZKTeco", icon: <FaTools className="text-green-600" /> },
     { name: "Vercel", icon: <SiVercel className="text-black dark:text-white" /> },
     { name: "Railway", icon: <SiRailway className="text-gray-800 dark:text-gray-300" /> },
-    { name: "GitHub Pages", icon: <FaGithub className="text-gray-800 dark:text-gray-300" /> },
   ];
 
   // Sistemas Operativos
   const osSkills = [
     { name: "Linux", icon: <FaLinux className="text-black dark:text-white" /> },
     { name: "Windows", icon: <FaWindows className="text-blue-500" /> },
-    { name: "macOS", icon: <FaReact className="text-black dark:text-white" /> },
+    { name: "Ubuntu", icon: <FaLinux className="text-orange-500" /> },
+    { name: "Debian", icon: <FaLinux className="text-red-500" /> },
+    { name: "CentOS", icon: <FaLinux className="text-purple-500" /> },
+    { name: "Windows Server", icon: <FaWindows className="text-blue-700" /> },
+  ];
+
+  // Habilidades Blandas
+  const softSkills = [
+    { name: "Trabajo en Equipo", icon: <FaReact className="text-green-500" /> },
+    { name: "Aprendizaje Autónomo", icon: <FaReact className="text-blue-500" /> },
+    { name: "Resolución de Problemas", icon: <FaReact className="text-purple-500" /> },
+    { name: "Comunicación Efectiva", icon: <FaReact className="text-orange-500" /> },
+    { name: "Liderazgo", icon: <FaReact className="text-red-500" /> },
+    { name: "Adaptabilidad", icon: <FaReact className="text-indigo-500" /> },
   ];
 
   // Animación para los badges de habilidades
@@ -177,6 +196,10 @@ const SkillsSection = () => {
           <div>
             <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaLaptopCode /> {t("skills", "operatingSystems")}</h3>
             {renderSkillBadges(osSkills)}
+          </div>
+          <div>
+            <h3 className="text-xl font-semibold mb-4 text-purple-700 dark:text-purple-300 flex items-center gap-2"><FaReact /> Habilidades Blandas</h3>
+            {renderSkillBadges(softSkills)}
           </div>
         </div>
       </div>
