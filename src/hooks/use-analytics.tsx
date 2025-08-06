@@ -11,7 +11,7 @@ declare global {
 }
 
 // Cargar Google Analytics
-export const initGA = () => {
+export const initGA = (withConsent: boolean = false) => {
   // Crear script para gtag
   const script1 = document.createElement('script');
   script1.async = true;
@@ -24,9 +24,19 @@ export const initGA = () => {
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    
+    // Configurar consentimiento inicial
+    gtag('consent', 'default', {
+      'analytics_storage': '${withConsent ? 'granted' : 'denied'}'
+    });
+    
     gtag('config', '${GA_TRACKING_ID}', {
       page_title: document.title,
       page_location: window.location.href,
+      ${withConsent ? '' : `
+      storage: 'none',
+      cookie_expires: 0,
+      cookie_update: false`}
     });
   `;
   document.head.appendChild(script2);
@@ -35,9 +45,18 @@ export const initGA = () => {
 // Hook para usar Analytics
 export const useAnalytics = () => {
   useEffect(() => {
-    // Solo cargar en producción
-    if (import.meta.env.PROD && GA_TRACKING_ID !== 'G-XXXXXXXXXX') {
-      initGA();
+    // Solo cargar en producción y desarrollo
+    if (GA_TRACKING_ID !== 'G-XXXXXXXXXX') {
+      // Verificar consentimiento de cookies
+      const consent = localStorage.getItem('cookie-consent');
+      
+      if (consent) {
+        const consentData = JSON.parse(consent);
+        initGA(consentData.analytics);
+      } else {
+        // Inicializar sin consentimiento (cookies denegadas por defecto)
+        initGA(false);
+      }
     }
   }, []);
 

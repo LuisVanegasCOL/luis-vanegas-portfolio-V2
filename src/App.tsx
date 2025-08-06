@@ -15,6 +15,8 @@ import { LanguageProvider } from "./contexts/LanguageContext";
 import { useAnalytics } from "./hooks/use-analytics";
 import { useServiceWorker } from "./hooks/use-service-worker";
 import ErrorBoundary from "./components/ErrorBoundary";
+import CookieBanner from "./components/CookieBanner";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 const queryClient = new QueryClient();
 
@@ -31,6 +33,8 @@ const App = () => {
             <TooltipProvider>
               <Toaster />
               <Sonner />
+              <CookieBanner />
+              <WhatsAppButton />
               <BrowserRouter>
                 <Suspense fallback={
                   <div className="min-h-screen flex flex-col space-y-4 p-4">
