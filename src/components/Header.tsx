@@ -56,6 +56,11 @@ const Header = () => {
               </a>
             </li>
             <li>
+              <a href="/informatico/" className="text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors">
+                Informático
+              </a>
+            </li>
+            <li>
               <a href="#contact" className="text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors">
                 {t("header", "contact")}
               </a>
@@ -147,6 +152,15 @@ const Header = () => {
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {t("header", "resume")}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/informatico"
+                  className="block py-2 text-slate-700 dark:text-slate-200 hover:text-primary dark:hover:text-primary transition-colors"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  Informático
                 </a>
               </li>
               <li>
