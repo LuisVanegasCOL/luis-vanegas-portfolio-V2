@@ -1,11 +1,7 @@
 {
   "redirects": [
-    { "source": "/informatico", "destination": "https://luisvanegas-servicios.vercel.app", "permanent": false },
-    { "source": "/informatico/:path*", "destination": "https://luisvanegas-servicios.vercel.app/:path*", "permanent": false },
-    { "source": "/Informatico", "destination": "https://luisvanegas-servicios.vercel.app", "permanent": false },
-    { "source": "/Informatico/:path*", "destination": "https://luisvanegas-servicios.vercel.app/:path*", "permanent": false },
-    { "source": "/servicios", "destination": "https://luisvanegas-servicios.vercel.app", "permanent": true },
-    { "source": "/servicios/", "destination": "https://luisvanegas-servicios.vercel.app", "permanent": true },
-    { "source": "/servicios/:path*", "destination": "https://luisvanegas-servicios.vercel.app/:path*", "permanent": true }
+    { "source": "/servicios", "destination": "/informatico", "permanent": true },
+    { "source": "/servicios/", "destination": "/informatico", "permanent": true },
+    { "source": "/servicios/:path*", "destination": "/informatico/:path*", "permanent": true }
   ]
 }
