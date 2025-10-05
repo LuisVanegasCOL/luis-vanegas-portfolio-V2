@@ -1,6 +1,7 @@
 {
   "redirects": [
     { "source": "/servicios", "destination": "/informatico", "permanent": true },
+    { "source": "/servicios/", "destination": "/informatico", "permanent": true },
     { "source": "/servicios/:path*", "destination": "/informatico/:path*", "permanent": true }
   ],
   "rewrites": [
