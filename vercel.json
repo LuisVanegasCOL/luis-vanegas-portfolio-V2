@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/Informatico", "destination": "https://luisvanegas-servicios.vercel.app" },
+    { "source": "/Informatico/:path*", "destination": "https://luisvanegas-servicios.vercel.app/:path*" }
+  ]
+}
