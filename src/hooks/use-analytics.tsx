@@ -3,13 +3,6 @@ import { useEffect } from 'react';
 // Google Analytics tracking ID (será configurado como variable de entorno)
 const GA_TRACKING_ID = import.meta.env.VITE_GA_TRACKING_ID || 'G-XXXXXXXXXX';
 
-declare global {
-  interface Window {
-    gtag: (...args: any[]) => void;
-    dataLayer: any[];
-  }
-}
-
 // Cargar Google Analytics
 export const initGA = (withConsent: boolean = false) => {
   // Crear script para gtag

@@ -13,7 +13,7 @@ export class EmailService {
     formData.append('email', data.email);
     formData.append('subject', data.subject || 'Contacto desde portfolio');
     formData.append('message', data.message);
-    formData.append('_to', 'contacto@luisvanegasdev.es');
+    formData.append('_to', 'luisvanegraes@gmail.com');
     formData.append('_subject', `Nuevo mensaje de ${data.name} - ${data.subject || 'Contacto'}`);
     formData.append('_next', 'https://luisvanegasdev.es/');
     formData.append('_format', 'plain');
@@ -35,7 +35,7 @@ export class EmailService {
       from_email: data.email,
       subject: data.subject || 'Contacto desde portfolio',
       message: data.message,
-      to_email: 'contacto@luisvanegasdev.es',
+      to_email: 'luisvanegraes@gmail.com',
     };
 
     // Esta es una implementación de ejemplo - necesitarías las credenciales de EmailJS
@@ -72,7 +72,7 @@ export class EmailService {
       console.error('Error al enviar mensaje:', error);
       return {
         success: false,
-        message: "Hubo un problema al enviar tu mensaje. Por favor, inténtalo de nuevo o escríbeme directamente a contacto@luisvanegasdev.es"
+        message: "Hubo un problema al enviar tu mensaje. Por favor, inténtalo de nuevo o escríbeme directamente a luisvanegraes@gmail.com"
       };
     }
   }

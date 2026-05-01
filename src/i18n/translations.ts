@@ -3,18 +3,37 @@ export const translations = {
   en: {
     header: {
       about: "About",
-      resume: "Resume",
+      experience: "Resume",
+      education: "Education",
+      ai: "AI",
       projects: "Projects",
-      skills: "Skills",
+      skills: "Stack",
+      resume: "Resume",
       contact: "Contact",
     },
     hero: {
       greeting: "👋 Hello! I'm",
-      title: ["Luis Ricardo Vanegas G.", "Fullstack Developer", "React & Spring Boot Specialist", "Systems Engineer"],
+      title: ["Luis Ricardo Vanegas G.", "Full Stack Developer", "Python · Django · React · AI", "Systems Engineer"],
       subtitle: "Systems Engineer – Cybersecurity Postgraduate – Fullstack Development",
-      description: "🚀 Fullstack Developer with complete tech stack: React 18 + TypeScript + Spring Boot + MySQL. I build scalable web applications from scratch to production. Unique combination: solid N1/N2 technical support experience + modern development + advanced cybersecurity knowledge. Real deployed projects, robust REST APIs and secure architectures. Systems Engineer + Fullstack Master's + Cybersecurity Postgraduate.",
+      description: "🚀 Full Stack Developer focused on Python · Django REST Framework · React · TypeScript with deployments on AWS and Heroku. I build robust APIs, integrate AI solutions in production and ship end-to-end features with a UX focus. Uncommon background: N1/N2 support + modern development + cybersecurity. Systems Engineer · Fullstack Master's · Cybersecurity Postgraduate.",
       contactMe: "Contact Me",
       viewProjects: "View Projects",
+    },
+    ai: {
+      title: "AI & Automation",
+      subtitle: "Artificial Intelligence integrated into my daily work",
+      description: "I use AI as a daily productivity tool, integrate models into real projects and explore new AI-assisted development paradigms.",
+      highlight: "I use AI every day at work to optimize processes, automate tasks and accelerate development.",
+      modelsTitle: "Models & Platforms",
+      modelsDescription: "Cloud and local LLMs I actively use in projects and workflow",
+      protocolsTitle: "Protocols & Methodologies",
+      protocolsDescription: "I actively run MCPs and apply emerging AI-assisted development frameworks",
+      applicationsTitle: "Practical applications",
+      applicationsDescription: "How I apply AI in production and daily work",
+      appProductivity: "Daily productivity: code, docs and process optimization",
+      appAutomation: "Automation of internal tools and workflows",
+      appChatbots: "Chatbots with local AI (Ollama) integrated into apps",
+      appAnalytics: "Real-time analytics and AI-powered insights"
     },
     resume: {
       title: "Professional Summary",
@@ -26,30 +45,39 @@ export const translations = {
       workExperience: "Work Experience",
       education: "Academic Education",
       // Experiencias laborales
-      currentJob: "IT Technician",
-      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONA, SPAIN — 2025",
+      currentJob: "Full Stack Developer",
+      currentJobCompany: "INVELON, LLEIDA, SPAIN — Oct. 2025 – Present",
       currentJobTasks: [
+        "Full stack development of robust web applications with React, Python and Django",
+        "Design and integration of REST APIs and automation tools",
+        "Optimization of accessible and responsive UI/UX based on client feedback",
+        "Cloud deployment and management (Google Cloud, AWS S3, Heroku) with CI/CD and Git",
+        "Collaboration in cross-functional teams and internal technical support"
+      ],
+      previousJob1: "IT Technician",
+      previousJob1Company: "ZAIDAN IT SOLUTIONS, TARRAGONA, SPAIN — 2025",
+      previousJob1Tasks: [
         "Resolution of N1 and N2 technical incidents in corporate environments",
         "Windows and Linux systems administration (Ubuntu, Debian, CentOS)",
         "Office 365 support, ticket management with ServiceNow and SCCM"
       ],
-      previousJob1: "IT Technician",
-      previousJob1Company: "LACASADELPC | Reus, Spain | 2024",
-      previousJob1Tasks: [
+      previousJob2: "IT Technician",
+      previousJob2Company: "LACASADELPC | Reus, Spain | 2024",
+      previousJob2Tasks: [
         "Hardware diagnosis and repair (PCs, servers)",
         "Installation and maintenance of Linux and Windows environments",
         "Personalized technical support and technology consulting to clients"
       ],
-      previousJob2: "Support and Projects Engineer",
-      previousJob2Company: "SELECT US | Medellín, Colombia | 2024",
-      previousJob2Tasks: [
+      previousJob3: "Support and Projects Engineer",
+      previousJob3Company: "SELECT US | Medellín, Colombia | 2024",
+      previousJob3Tasks: [
         "Implementation and support for ZKTeco biometric systems",
         "IT project management and payroll software support",
         "Coordination with clients for critical incident resolution"
       ],
-      previousJob3: "Support Analyst II",
-      previousJob3Company: "Teleperformance Colombia | Bogotá, Colombia | 2022 – 2024",
-      previousJob3Tasks: [
+      previousJob4: "Support Analyst II",
+      previousJob4Company: "Teleperformance Colombia | Bogotá, Colombia | 2022 – 2024",
+      previousJob4Tasks: [
         "Active Directory, Exchange and Linux server administration",
         "LAN network configuration and VPN access",
         "Technical support for international client platforms"
@@ -96,6 +124,8 @@ export const translations = {
       dataAnalysis: "Data Analysis & Visualization",
       cybersecurity: "Cybersecurity & Pentesting",
       devOps: "Development & DevOps Tools",
+      cloudDevops: "Cloud & DevOps",
+      softSkills: "Soft skills",
       operatingSystems: "Operating Systems"
     },
     contact: {
@@ -107,7 +137,7 @@ export const translations = {
       send: "Send Message",
     },
     footer: {
-      rights: "© 2025 Luis Vanegas. All rights reserved.",
+      rights: "© 2026 Luis Vanegas. All rights reserved.",
       quickLinks: "Quick Links",
       about: "About me",
       resume: "Resume",
@@ -119,18 +149,37 @@ export const translations = {
   es: {
     header: {
       about: "Sobre mí",
-      resume: "Currículum",
+      experience: "Currículum",
+      education: "Estudios",
+      ai: "IA",
       projects: "Proyectos",
-      skills: "Habilidades",
+      skills: "Stack",
+      resume: "Currículum",
       contact: "Contacto",
     },
     hero: {
       greeting: "👋 ¡Hola! Soy",
-          title: ["Luis Ricardo Vanegas G.", "Desarrollador Fullstack", "Especialista en React & Spring Boot", "Ingeniero de Sistemas"],
-    subtitle: "Ing. Sistemas – Posgrado en Ciberseguridad – Desarrollo Fullstack",
-    description: "🚀 Desarrollador Fullstack con stack técnico completo: React 18 + TypeScript + Spring Boot + MySQL. Creo aplicaciones web escalables desde cero hasta producción. Combinación única: sólida experiencia en soporte técnico N1/N2 + desarrollo moderno + conocimientos avanzados en ciberseguridad. Proyectos reales desplegados, APIs REST robustas y arquitecturas seguras. Ingeniero de Sistemas + Máster Fullstack + Posgrado en Ciberseguridad.",
+      title: ["Luis Ricardo Vanegas G.", "Desarrollador Full Stack", "Python · Django · React · IA", "Ingeniero de Sistemas"],
+      subtitle: "Ing. Sistemas – Posgrado en Ciberseguridad – Desarrollo Fullstack",
+      description: "🚀 Desarrollador Full Stack centrado en Python · Django REST Framework · React · TypeScript y despliegues en AWS y Heroku. Construyo APIs robustas, integro soluciones de IA en producción y entrego features end-to-end con foco en UX. Background poco habitual: soporte N1/N2 + desarrollo moderno + ciberseguridad. Ing. de Sistemas · Máster Fullstack · Posgrado en Ciberseguridad.",
       contactMe: "Contáctame",
       viewProjects: "Ver proyectos",
+    },
+    ai: {
+      title: "IA & Automatización",
+      subtitle: "Inteligencia Artificial integrada en mi día a día",
+      description: "Uso IA como herramienta de productividad diaria, integro modelos en proyectos reales y exploro nuevos paradigmas de desarrollo asistido.",
+      highlight: "Uso IA cada día en mi trabajo para optimizar procesos, automatizar tareas y acelerar el desarrollo.",
+      modelsTitle: "Modelos & Plataformas",
+      modelsDescription: "LLMs en cloud y locales que uso activamente en proyectos y workflow",
+      protocolsTitle: "Protocolos & Metodologías",
+      protocolsDescription: "Uso MCPs activos y aplico frameworks emergentes de desarrollo asistido por IA",
+      applicationsTitle: "Aplicación práctica",
+      applicationsDescription: "Cómo aplico IA en producción y trabajo diario",
+      appProductivity: "Productividad diaria: código, documentación y optimización",
+      appAutomation: "Automatización de herramientas y flujos internos",
+      appChatbots: "Chatbots con IA local (Ollama) integrados en apps",
+      appAnalytics: "Analytics en tiempo real e insights con IA"
     },
     resume: {
       title: "Resumen Profesional",
@@ -142,29 +191,38 @@ export const translations = {
       workExperience: "Experiencia Laboral",
       education: "Formación Académica",
       // Experiencias laborales
-      currentJob: "Técnico Informático",
-      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONA, ESPAÑA — 2025",
+      currentJob: "Desarrollador Full Stack",
+      currentJobCompany: "INVELON, LÉRIDA, ESPAÑA — oct. 2025 – actualidad",
       currentJobTasks: [
+        "Desarrollo full stack de aplicaciones web con React, Python y Django",
+        "Diseño e integración de APIs REST y herramientas de automatización",
+        "Optimización de UI/UX accesible y responsiva basada en feedback de clientes",
+        "Despliegue y gestión cloud (Google Cloud, AWS S3, Heroku) con CI/CD y Git",
+        "Colaboración en equipos multidisciplinarios y soporte técnico interno"
+      ],
+      previousJob1: "Técnico Informático",
+      previousJob1Company: "ZAIDAN IT SOLUTIONS, TARRAGONA, ESPAÑA — 2025",
+      previousJob1Tasks: [
         "Resolución de incidencias técnicas N1 y N2 en entornos corporativos",
         "Administración de sistemas Windows y Linux (Ubuntu, Debian, CentOS)",
         "Soporte de Office 365, gestión de tickets con ServiceNow y SCCM"
       ],
-      previousJob1: "Técnico Informático",
-      previousJob1Company: "LACASADELPC, REUS, ESPAÑA — 2024",
-      previousJob1Tasks: [
+      previousJob2: "Técnico Informático",
+      previousJob2Company: "LACASADELPC, REUS, ESPAÑA — 2024",
+      previousJob2Tasks: [
         "Diagnóstico y reparación de ordenadores y servidores",
         "Mantenimiento y configuración de entornos Linux y Windows"
       ],
-      previousJob2: "Ingeniero de Soporte y Proyectos TI",
-      previousJob2Company: "SELECT US, MEDELLÍN COLOMBIA — 2024",
-      previousJob2Tasks: [
+      previousJob3: "Ingeniero de Soporte y Proyectos TI",
+      previousJob3Company: "SELECT US, MEDELLÍN COLOMBIA — 2024",
+      previousJob3Tasks: [
         "Realicé migraciones de servidores Windows y Linux, asegurando la continuidad operativa",
         "Brindé soporte técnico a un sistema de prenómina propio, incluyendo gestión de incidencias",
         "Configuré e integré múltiples dispositivos biométricos para control de acceso (ZKTeco)"
       ],
-      previousJob3: "Analista de Soporte II",
-      previousJob3Company: "TELEPERFORMANCE COLOMBIA, Colombia — 2022 - 2024",
-      previousJob3Tasks: [
+      previousJob4: "Analista de Soporte II",
+      previousJob4Company: "TELEPERFORMANCE COLOMBIA, Colombia — 2022 - 2024",
+      previousJob4Tasks: [
         "Soporte técnico N1 y N2 a plataformas de clientes",
         "Administración de Active Directory y Exchange",
         "Mantenimiento de servidores Linux, configuración de redes LAN/VPN",
@@ -216,6 +274,8 @@ export const translations = {
       dataAnalysis: "Análisis y Visualización de Datos",
       cybersecurity: "Ciberseguridad y Pentesting",
       devOps: "Herramientas de Desarrollo y DevOps",
+      cloudDevops: "Cloud & DevOps",
+      softSkills: "Soft skills",
       operatingSystems: "Sistemas Operativos"
     },
     contact: {
@@ -227,7 +287,7 @@ export const translations = {
       send: "Enviar mensaje",
     },
     footer: {
-      rights: "© 2025 Luis Vanegas. Todos los derechos reservados.",
+      rights: "© 2026 Luis Vanegas. Todos los derechos reservados.",
       quickLinks: "Enlaces rápidos",
       about: "Sobre mí",
       resume: "Resumen",
@@ -239,18 +299,37 @@ export const translations = {
   ca: {
     header: {
       about: "Sobre mi",
-      resume: "Currículum",
+      experience: "Currículum",
+      education: "Estudis",
+      ai: "IA",
       projects: "Projectes",
-      skills: "Habilitats",
+      skills: "Stack",
+      resume: "Currículum",
       contact: "Contacte",
     },
     hero: {
       greeting: "👋 Hola! Sóc",
-      title: ["Luis Ricardo Vanegas G.", "Desenvolupador Fullstack", "Especialista en React & Spring Boot", "Enginyer de Sistemes"],
+      title: ["Luis Ricardo Vanegas G.", "Desenvolupador Full Stack", "Python · Django · React · IA", "Enginyer de Sistemes"],
       subtitle: "Eng. Sistemes – Postgrau en Ciberseguretat – Desenvolupament Fullstack",
-      description: "🚀 Desenvolupador Fullstack amb stack tècnic complet: React 18 + TypeScript + Spring Boot + MySQL. Creo aplicacions web escalables des de zero fins a producció. Combinació única: sòlida experiència en suport tècnic N1/N2 + desenvolupament modern + coneixements avançats en ciberseguretat. Projectes reals desplegats, APIs REST robustes i arquitectures segures. Enginyer de Sistemes + Màster Fullstack + Postgrau en Ciberseguretat.",
+      description: "🚀 Desenvolupador Full Stack centrat en Python · Django REST Framework · React · TypeScript i desplegaments a AWS i Heroku. Construeixo APIs robustes, integro solucions d'IA en producció i lliuro features end-to-end amb focus en UX. Background poc habitual: suport N1/N2 + desenvolupament modern + ciberseguretat. Eng. de Sistemes · Màster Fullstack · Postgrau en Ciberseguretat.",
       contactMe: "Contacta'm",
       viewProjects: "Veure projectes",
+    },
+    ai: {
+      title: "IA & Automatització",
+      subtitle: "Intel·ligència Artificial integrada al meu dia a dia",
+      description: "Faig servir IA com a eina de productivitat diària, integro models en projectes reals i exploro nous paradigmes de desenvolupament assistit.",
+      highlight: "Faig servir IA cada dia a la feina per optimitzar processos, automatitzar tasques i accelerar el desenvolupament.",
+      modelsTitle: "Models & Plataformes",
+      modelsDescription: "LLMs al cloud i locals que faig servir activament en projectes i workflow",
+      protocolsTitle: "Protocols & Metodologies",
+      protocolsDescription: "Faig servir MCPs actius i aplico frameworks emergents de desenvolupament assistit per IA",
+      applicationsTitle: "Aplicació pràctica",
+      applicationsDescription: "Com aplico IA en producció i treball diari",
+      appProductivity: "Productivitat diària: codi, documentació i optimització",
+      appAutomation: "Automatització d'eines i fluxos interns",
+      appChatbots: "Chatbots amb IA local (Ollama) integrats en apps",
+      appAnalytics: "Analytics en temps real i insights amb IA"
     },
     resume: {
       title: "Resum Professional",
@@ -262,29 +341,38 @@ export const translations = {
       workExperience: "Experiència Laboral",
       education: "Formació Acadèmica",
       // Experiències laborals
-      currentJob: "Tècnic Informàtic",
-      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONA, ESPANYA — 2025",
+      currentJob: "Desenvolupador Full Stack",
+      currentJobCompany: "INVELON, LLEIDA, CATALUNYA — oct. 2025 – actualitat",
       currentJobTasks: [
+        "Desenvolupament full stack d'aplicacions web amb React, Python i Django",
+        "Disseny i integració d'APIs REST i eines d'automatització",
+        "Optimització d'UI/UX accessible i responsiva basada en feedback de clients",
+        "Desplegament i gestió cloud (Google Cloud, AWS S3, Heroku) amb CI/CD i Git",
+        "Col·laboració en equips multidisciplinaris i suport tècnic intern"
+      ],
+      previousJob1: "Tècnic Informàtic",
+      previousJob1Company: "ZAIDAN IT SOLUTIONS, TARRAGONA, ESPANYA — 2025",
+      previousJob1Tasks: [
         "Resolució d'incidències tècniques N1 i N2 en entorns corporatius",
         "Administració de sistemes Windows i Linux (Ubuntu, Debian, CentOS)",
         "Suport d'Office 365, gestió de tiquets amb ServiceNow i SCCM"
       ],
-      previousJob1: "Tècnic Informàtic",
-      previousJob1Company: "LACASADELPC, REUS, ESPANYA — 2024",
-      previousJob1Tasks: [
+      previousJob2: "Tècnic Informàtic",
+      previousJob2Company: "LACASADELPC, REUS, ESPANYA — 2024",
+      previousJob2Tasks: [
         "Diagnòstic i reparació d'ordinadors i servidors",
         "Manteniment i configuració d'entorns Linux i Windows"
       ],
-      previousJob2: "Enginyer de Suport i Projectes TI",
-      previousJob2Company: "SELECT US, MEDELLÍN COLÒMBIA — 2024",
-      previousJob2Tasks: [
+      previousJob3: "Enginyer de Suport i Projectes TI",
+      previousJob3Company: "SELECT US, MEDELLÍN COLÒMBIA — 2024",
+      previousJob3Tasks: [
         "Vaig realitzar migracions de servidors Windows i Linux, assegurant la continuïtat operativa",
         "Vaig brindar suport tècnic a un sistema de prenòmina propi, incloent gestió d'incidències",
         "Vaig configurar i integrar múltiples dispositius biomètrics per al control d'accés (ZKTeco)"
       ],
-      previousJob3: "Analista de Suport II",
-      previousJob3Company: "TELEPERFORMANCE COLOMBIA, Colòmbia — 2022 - 2024",
-      previousJob3Tasks: [
+      previousJob4: "Analista de Suport II",
+      previousJob4Company: "TELEPERFORMANCE COLOMBIA, Colòmbia — 2022 - 2024",
+      previousJob4Tasks: [
         "Suport tècnic N1 i N2 a plataformes de clients",
         "Administració d'Active Directory i Exchange",
         "Manteniment de servidors Linux, configuració de xarxes LAN/VPN",
@@ -336,6 +424,8 @@ export const translations = {
       dataAnalysis: "Anàlisi i Visualització de Dades",
       cybersecurity: "Ciberseguretat i Pentesting",
       devOps: "Eines de Desenvolupament i DevOps",
+      cloudDevops: "Cloud & DevOps",
+      softSkills: "Soft skills",
       operatingSystems: "Sistemes Operatius"
     },
     contact: {
@@ -347,7 +437,7 @@ export const translations = {
       send: "Enviar missatge",
     },
     footer: {
-      rights: "© 2025 Luis Vanegas. Tots els drets reservats.",
+      rights: "© 2026 Luis Vanegas. Tots els drets reservats.",
       quickLinks: "Enllaços ràpids",
       about: "Sobre mi",
       resume: "Resum",
@@ -359,18 +449,37 @@ export const translations = {
   fr: {
     header: {
       about: "À propos",
-      resume: "CV",
+      experience: "Parcours",
+      education: "Études",
+      ai: "IA",
       projects: "Projets",
-      skills: "Compétences",
+      skills: "Stack",
+      resume: "CV",
       contact: "Contact",
     },
     hero: {
       greeting: "👋 Bonjour! Je suis",
-      title: ["Luis Ricardo Vanegas G.", "Développeur Fullstack", "Spécialiste React & Spring Boot", "Ingénieur Systèmes"],
+      title: ["Luis Ricardo Vanegas G.", "Développeur Full Stack", "Python · Django · React · IA", "Ingénieur Systèmes"],
       subtitle: "Ing. Systèmes – Post-diplôme Cybersécurité – Développement Fullstack",
-      description: "🚀 Développeur Fullstack avec stack technique complet: React 18 + TypeScript + Spring Boot + MySQL. Je crée des applications web évolutives de zéro à la production. Combinaison unique: solide expérience en support technique N1/N2 + développement moderne + connaissances avancées en cybersécurité. Projets réels déployés, APIs REST robustes et architectures sécurisées. Ingénieur Systèmes + Master Fullstack + Post-diplôme en Cybersécurité.",
+      description: "🚀 Développeur Full Stack axé sur Python · Django REST Framework · React · TypeScript avec déploiements sur AWS et Heroku. Je construis des APIs robustes, intègre des solutions d'IA en production et livre des fonctionnalités end-to-end avec un focus UX. Profil atypique : support N1/N2 + développement moderne + cybersécurité. Ing. Systèmes · Master Fullstack · Post-diplôme Cybersécurité.",
       contactMe: "Contactez-moi",
       viewProjects: "Voir les projets",
+    },
+    ai: {
+      title: "IA & Automatisation",
+      subtitle: "Intelligence Artificielle intégrée à mon quotidien",
+      description: "J'utilise l'IA comme outil de productivité quotidien, j'intègre des modèles dans des projets réels et j'explore de nouveaux paradigmes de développement assisté.",
+      highlight: "J'utilise l'IA chaque jour au travail pour optimiser les processus, automatiser les tâches et accélérer le développement.",
+      modelsTitle: "Modèles & Plateformes",
+      modelsDescription: "LLMs cloud et locaux que j'utilise activement dans les projets et workflow",
+      protocolsTitle: "Protocoles & Méthodologies",
+      protocolsDescription: "J'utilise activement des MCPs et j'applique des frameworks émergents de développement assisté par IA",
+      applicationsTitle: "Application pratique",
+      applicationsDescription: "Comment j'applique l'IA en production et au quotidien",
+      appProductivity: "Productivité quotidienne : code, documentation et optimisation",
+      appAutomation: "Automatisation d'outils et de flux internes",
+      appChatbots: "Chatbots avec IA locale (Ollama) intégrés aux apps",
+      appAnalytics: "Analytics en temps réel et insights par IA"
     },
     resume: {
       title: "Résumé Professionnel",
@@ -382,29 +491,38 @@ export const translations = {
       workExperience: "Expérience Professionnelle",
       education: "Formation Académique",
       // Expérience professionnelle
-      currentJob: "Technicien Informatique",
-      currentJobCompany: "ZAIDAN IT SOLUTIONS, TARRAGONE, ESPAGNE — 2025",
+      currentJob: "Développeur Full Stack",
+      currentJobCompany: "INVELON, LLEIDA, ESPAGNE — oct. 2025 – présent",
       currentJobTasks: [
+        "Développement full stack d'applications web avec React, Python et Django",
+        "Conception et intégration d'APIs REST et outils d'automatisation",
+        "Optimisation d'UI/UX accessible et responsive basée sur le feedback client",
+        "Déploiement et gestion cloud (Google Cloud, AWS S3, Heroku) avec CI/CD et Git",
+        "Collaboration en équipes pluridisciplinaires et support technique interne"
+      ],
+      previousJob1: "Technicien Informatique",
+      previousJob1Company: "ZAIDAN IT SOLUTIONS, TARRAGONE, ESPAGNE — 2025",
+      previousJob1Tasks: [
         "Résolution d'incidents techniques N1 et N2 dans des environnements corporatifs",
         "Administration de systèmes Windows et Linux (Ubuntu, Debian, CentOS)",
         "Support Office 365, gestion de tickets avec ServiceNow et SCCM"
       ],
-      previousJob1: "Technicien Informatique",
-      previousJob1Company: "LACASADELPC, REUS, ESPAGNE — 2024",
-      previousJob1Tasks: [
+      previousJob2: "Technicien Informatique",
+      previousJob2Company: "LACASADELPC, REUS, ESPAGNE — 2024",
+      previousJob2Tasks: [
         "Diagnostic et réparation d'ordinateurs et serveurs",
         "Maintenance et configuration d'environnements Linux et Windows"
       ],
-      previousJob2: "Ingénieur Support et Projets IT",
-      previousJob2Company: "SELECT US, MEDELLÍN COLOMBIE — 2024",
-      previousJob2Tasks: [
+      previousJob3: "Ingénieur Support et Projets IT",
+      previousJob3Company: "SELECT US, MEDELLÍN COLOMBIE — 2024",
+      previousJob3Tasks: [
         "J'ai réalisé des migrations de serveurs Windows et Linux, assurant la continuité opérationnelle",
         "J'ai fourni un support technique à un système de paie propriétaire, incluant la gestion d'incidents",
         "J'ai configuré et intégré plusieurs dispositifs biométriques pour le contrôle d'accès (ZKTeco)"
       ],
-      previousJob3: "Analyste Support II",
-      previousJob3Company: "TELEPERFORMANCE COLOMBIA, Colombie — 2022 - 2024",
-      previousJob3Tasks: [
+      previousJob4: "Analyste Support II",
+      previousJob4Company: "TELEPERFORMANCE COLOMBIA, Colombie — 2022 - 2024",
+      previousJob4Tasks: [
         "Support technique N1 et N2 pour plateformes clients",
         "Administration d'Active Directory et Exchange",
         "Maintenance de serveurs Linux, configuration de réseaux LAN/VPN",
@@ -456,6 +574,8 @@ export const translations = {
       dataAnalysis: "Analyse et Visualisation de Données",
       cybersecurity: "Cybersécurité et Pentesting",
       devOps: "Outils de Développement et DevOps",
+      cloudDevops: "Cloud & DevOps",
+      softSkills: "Soft skills",
       operatingSystems: "Systèmes d'Exploitation"
     },
     contact: {
@@ -467,7 +587,7 @@ export const translations = {
       send: "Envoyer message",
     },
     footer: {
-      rights: "© 2025 Luis Vanegas. Tous droits réservés.",
+      rights: "© 2026 Luis Vanegas. Tous droits réservés.",
       quickLinks: "Liens rapides",
       about: "À propos",
       resume: "CV",

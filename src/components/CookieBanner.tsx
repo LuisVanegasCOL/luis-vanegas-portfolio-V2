@@ -2,12 +2,10 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from "@/hooks/use-translations";
 
 const CookieBanner = () => {
   const [showBanner, setShowBanner] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
-  const { t } = useTranslations();
 
   useEffect(() => {
     // Verificar si el usuario ya ha dado consentimiento
@@ -205,12 +203,5 @@ const CookieSettings = ({ onSave, onBack }: { onSave: (analytics: boolean) => vo
     </div>
   );
 };
-
-// Declarar tipos para window.gtag
-declare global {
-  interface Window {
-    gtag: (...args: any[]) => void;
-  }
-}
 
 export default CookieBanner;

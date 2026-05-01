@@ -1,11 +1,9 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from "@/hooks/use-translations";
 
 const WhatsAppButton = () => {
   const [isVisible, setIsVisible] = useState(false);
   const [showTooltip, setShowTooltip] = useState(false);
-  const { t } = useTranslations();
 
   useEffect(() => {
     // Mostrar botón después de 3 segundos
@@ -17,7 +15,7 @@ const WhatsAppButton = () => {
   }, []);
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "34673431587"; // Tu número sin espacios ni símbolos
+    const phoneNumber = "34711257367"; // Tu número sin espacios ni símbolos
     const message = encodeURIComponent(
       `¡Hola Luis! 👋 Vi tu portfolio web y me gustaría contactarte.`
     );
@@ -120,12 +118,5 @@ const WhatsAppButton = () => {
     </AnimatePresence>
   );
 };
-
-// Declarar tipos para window.gtag
-declare global {
-  interface Window {
-    gtag: (...args: any[]) => void;
-  }
-}
 
 export default WhatsAppButton;

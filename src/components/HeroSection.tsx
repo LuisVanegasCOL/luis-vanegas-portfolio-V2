@@ -1,145 +1,286 @@
-import { Button } from "@/components/ui/button";
-import AnimatedSection from "@/components/ui/animated-section";
-import { useParallax } from "@/hooks/use-parallax";
-import { TypewriterEffect } from "@/components/ui/typewriter-effect";
+import { useCallback, useMemo, useState } from "react";
+import { Linkedin, Github, Mail, Phone, ArrowUpRight, ArrowDown, Download, Loader2 } from "lucide-react";
 import { motion } from "framer-motion";
+import { toast } from "sonner";
+import AnimatedSection from "@/components/ui/animated-section";
+import { TypewriterEffect } from "@/components/ui/typewriter-effect";
+import CVDialog from "@/components/cv/CVDialog";
 import { useTranslations } from "@/hooks/use-translations";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { translations } from "@/i18n/translations";
+import {
+  CONTACT,
+  JOB_KEYS,
+  EDUCATION_KEYS,
+  SKILLS_GROUPS,
+  AI_MODELS,
+  AI_PROTOCOLS,
+  LANGUAGES_SPOKEN,
+} from "@/data/cv-data";
+import { buildCvKeywords, findMatches } from "@/lib/match-keywords";
+
+const linkClass =
+  "inline-flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors";
+
+const STATIC_LABELS: Record<
+  string,
+  { profile: string; languages: string; contact: string; matchHeader: string }
+> = {
+  es: { profile: "Perfil", languages: "Idiomas", contact: "Contacto", matchHeader: "Stack relevante para este puesto" },
+  en: { profile: "Profile", languages: "Languages", contact: "Contact", matchHeader: "Relevant stack for this role" },
+  ca: { profile: "Perfil", languages: "Idiomes", contact: "Contacte", matchHeader: "Stack rellevant per a aquest lloc" },
+  fr: { profile: "Profil", languages: "Langues", contact: "Contact", matchHeader: "Stack pertinent pour ce poste" },
+};
+
+async function loadImageAsJpegDataUrl(url: string, size = 240): Promise<string | undefined> {
+  try {
+    const res = await fetch(url);
+    if (!res.ok) return undefined;
+    const blob = await res.blob();
+    const bitmap = await createImageBitmap(blob);
+    const canvas = document.createElement("canvas");
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return undefined;
+    const scale = Math.max(size / bitmap.width, size / bitmap.height);
+    const w = bitmap.width * scale;
+    const h = bitmap.height * scale;
+    ctx.drawImage(bitmap, (size - w) / 2, (size - h) / 2, w, h);
+    return canvas.toDataURL("image/jpeg", 0.9);
+  } catch (err) {
+    console.warn("No se pudo cargar la foto para el CV:", err);
+    return undefined;
+  }
+}
 
 const HeroSection = () => {
-  const parallax = useParallax({ speed: 0.05, limit: 30 });
   const { t } = useTranslations();
   const { language } = useLanguage();
-  
   const titleWords = translations[language].hero.title;
-  
+  const [isGenerating, setIsGenerating] = useState(false);
+  const [dialogOpen, setDialogOpen] = useState(false);
+
+  const cvKeywords = useMemo(() => {
+    return buildCvKeywords({
+      skills: SKILLS_GROUPS.filter((g) => g.labelKey !== "softSkills").map((g) => ({ items: g.items })),
+      softSkills: SKILLS_GROUPS.find((g) => g.labelKey === "softSkills")?.items ?? [],
+      ai: { models: [...AI_MODELS], protocols: [...AI_PROTOCOLS] },
+      experiences: JOB_KEYS.map((key) => ({
+        role: t("resume", key) as string,
+        tasks: t("resume", `${key}Tasks`) as unknown as string[],
+      })),
+    });
+  }, [t]);
+
+  const computeMatches = useCallback(
+    (jobDescription: string) => findMatches(jobDescription, cvKeywords),
+    [cvKeywords]
+  );
+
+  const handleDownloadCV = async (jobDescription = "") => {
+    if (isGenerating) return;
+    setIsGenerating(true);
+    try {
+      const [{ generateAndDownloadCV }, photoDataUrl] = await Promise.all([
+        import("@/components/cv/CVDocument"),
+        loadImageAsJpegDataUrl(`${window.location.origin}/Perfil.webp`),
+      ]);
+      const labels = STATIC_LABELS[language] ?? STATIC_LABELS.es;
+
+      await generateAndDownloadCV({
+        language,
+        fullName: "Luis Ricardo Vanegas G.",
+        role: t("hero", "subtitle") as string,
+        description: t("hero", "description") as string,
+        email: CONTACT.email,
+        phone: CONTACT.phone,
+        location: CONTACT.location,
+        linkedin: CONTACT.linkedin,
+        github: CONTACT.github,
+        photoUrl: photoDataUrl ?? "",
+        experiences: JOB_KEYS.map((key) => ({
+          company: t("resume", `${key}Company`) as string,
+          role: t("resume", key) as string,
+          tasks: t("resume", `${key}Tasks`) as unknown as string[],
+        })),
+        education: EDUCATION_KEYS.map((key) => ({
+          degree: t("resume", key) as string,
+          school: t("resume", `${key}School`) as string,
+          status: t("resume", `${key}Status`) as string,
+        })),
+        skills: SKILLS_GROUPS.filter((g) => g.labelKey !== "softSkills").map((g) => ({
+          label: t("skills", g.labelKey) as string,
+          items: g.items,
+        })),
+        softSkills: SKILLS_GROUPS.find((g) => g.labelKey === "softSkills")?.items ?? [],
+        ai: { models: [...AI_MODELS], protocols: [...AI_PROTOCOLS] },
+        languagesSpoken: [...LANGUAGES_SPOKEN],
+        matchedKeywords: jobDescription ? findMatches(jobDescription, cvKeywords) : undefined,
+        labels: {
+          profile: labels.profile,
+          experience: t("resume", "workExperience") as string,
+          education: t("resume", "education") as string,
+          languages: labels.languages,
+          softSkills: t("skills", "softSkills") as string,
+          contact: labels.contact,
+          aiAndAutomation: t("ai", "title") as string,
+          techStack: t("skills", "title") as string,
+          matchHeader: labels.matchHeader,
+        },
+      });
+
+      toast.success("CV generado correctamente");
+      setDialogOpen(false);
+    } catch (err) {
+      console.error("Error generando CV:", err);
+      toast.error("No se pudo generar el CV. Inténtalo de nuevo.");
+    } finally {
+      setIsGenerating(false);
+    }
+  };
+
   return (
-    <section id="about" className="min-h-screen pt-32 pb-16 px-6 md:px-10 flex flex-col justify-center relative overflow-hidden">
-      {/* Background decoration with parallax */}
-      <motion.div 
-        className="absolute top-24 right-0 w-64 h-64 bg-primary/5 rounded-full filter blur-3xl"
-        style={{ x: parallax.x, y: parallax.y }}
-      ></motion.div>
-      <motion.div 
-        className="absolute bottom-12 left-0 w-96 h-96 bg-violet-100 dark:bg-violet-900/20 rounded-full filter blur-3xl"
-        style={{ x: -parallax.x / 2, y: -parallax.y / 2 }}
-      ></motion.div>
-      
-      <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
-        <AnimatedSection className="order-2 md:order-1">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            {t("hero", "greeting")} <span className="text-gradient">
-              <TypewriterEffect words={titleWords as string[]} delay={80} loop={true} />
+    <section
+      id="about"
+      className="min-h-screen pt-32 pb-16 px-6 md:px-10 flex flex-col justify-center bg-white dark:bg-slate-950"
+    >
+      <div className="max-w-5xl mx-auto w-full">
+        <AnimatedSection>
+          <div className="flex items-center justify-between mb-12">
+            <p className="font-mono text-xs text-slate-400 dark:text-slate-500 tracking-[0.2em] uppercase">
+              <span className="mr-2">00</span>
+              <span aria-hidden="true" className="mr-2">—</span>
+              Portfolio · 2026
+            </p>
+            <span className="font-mono text-xs text-slate-400 dark:text-slate-500 tracking-[0.2em] uppercase hidden md:flex items-center gap-2">
+              Disponible
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
             </span>
-          </h1>
-          <h2 className="text-2xl md:text-3xl font-medium text-slate-700 dark:text-slate-300 mb-6">
-            {t("hero", "subtitle")}
-          </h2>
-          <p className="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
-            {t("hero", "description")}
-          </p>
-          
-          <div className="flex flex-wrap gap-4">
-            <Button 
-              className="bg-primary hover:bg-primary/90 rounded-full px-8 py-6 transition-transform hover:scale-105 duration-300"
-            >
-              <a href="#contact">{t("hero", "contactMe")}</a>
-            </Button>
-            <Button 
-              variant="outline" 
-              className="border-slate-300 hover:border-primary hover:bg-white dark:hover:bg-slate-800 rounded-full px-8 py-6 transition-transform hover:scale-105 duration-300"
-            >
-              <a href="#projects">{t("hero", "viewProjects")}</a>
-            </Button>
-            <Button
-              asChild
-              variant="secondary"
-              className="rounded-full px-8 py-6 transition-transform hover:scale-105 duration-300 flex items-center gap-2"
-            >
-              <a href="/Luis Vanegas 2025.pdf" download target="_blank" rel="noopener noreferrer" className="no-underline flex items-center gap-2">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" className="inline-block">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" />
-                </svg>
-                {t("resume", "downloadButton")}
-              </a>
-            </Button>
-          </div>
-          
-          <div className="flex gap-5 mt-8">
-            <a 
-              href="https://www.linkedin.com/in/luisvanegasdev/" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="bg-white dark:bg-slate-800 p-3 rounded-full shadow-sm border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary/30 transition-all duration-300 hover:scale-110"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-linkedin">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect x="2" y="9" width="4" height="12"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
-            </a>
-            <a 
-              href="https://github.com/LuisVanegasCOL" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="bg-white dark:bg-slate-800 p-3 rounded-full shadow-sm border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary/30 transition-all duration-300 hover:scale-110"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-github">
-                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
-                <path d="M9 18c-4.51 2-5-2-7-2"></path>
-              </svg>
-            </a>
-            <a 
-              href="mailto:contacto@luisvanegasdev.es" 
-              className="bg-white dark:bg-slate-800 p-3 rounded-full shadow-sm border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary/30 transition-all duration-300 hover:scale-110"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail">
-                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-            </a>
-            <a 
-              href="tel:+34673431587" 
-              className="bg-white dark:bg-slate-800 p-3 rounded-full shadow-sm border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:text-primary hover:border-primary/30 transition-all duration-300 hover:scale-110"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-phone">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-              </svg>
-            </a>
           </div>
         </AnimatedSection>
-        
-        <AnimatedSection className="order-1 md:order-2 flex justify-center">
-          <div className="relative">
-            <motion.div 
-              className="absolute -inset-0.5 rounded-full bg-gradient-to-r from-primary to-violet-400 opacity-75 blur-sm"
-              animate={{ 
-                scale: [1, 1.05, 1],
-                rotate: [0, 5, -5, 0]
-              }}
-              transition={{ 
-                duration: 5,
-                repeat: Infinity,
-                ease: "easeInOut" 
-              }}
-            ></motion.div>
-            <div className="bg-white dark:bg-slate-800 p-1.5 rounded-full relative z-10 shadow-xl">
-              <motion.div 
-                className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden"
-                whileHover={{ scale: 1.05 }}
-                transition={{ type: "spring", stiffness: 400, damping: 10 }}
-              >
-                <img 
-                  src="/Perfil.png" 
-                  alt="Luis Vanegas" 
-                  className="w-full h-full object-cover"
-                />
-              </motion.div>
+
+        <div className="grid md:grid-cols-[1fr_auto] gap-10 md:gap-16 items-start">
+          <div>
+            <AnimatedSection delay={0.05}>
+              <p className="font-mono text-sm text-slate-500 dark:text-slate-500 mb-4">
+                {t("hero", "greeting")}
+              </p>
+            </AnimatedSection>
+
+            <AnimatedSection delay={0.1}>
+              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-slate-900 dark:text-white leading-[0.95] mb-6">
+                Luis Ricardo<br />Vanegas G.
+              </h1>
+            </AnimatedSection>
+
+            <AnimatedSection delay={0.15}>
+              <p className="text-xl md:text-2xl text-slate-700 dark:text-slate-300 mb-8 font-light">
+                <TypewriterEffect words={titleWords as string[]} delay={80} loop={true} />
+              </p>
+            </AnimatedSection>
+
+            <AnimatedSection delay={0.2}>
+              <motion.div
+                initial={{ width: 0 }}
+                whileInView={{ width: "3rem" }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: 0.3 }}
+                className="h-px bg-purple-500 mb-8"
+              />
+            </AnimatedSection>
+
+            <AnimatedSection delay={0.25}>
+              <p className="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-10 max-w-2xl">
+                {t("hero", "description")}
+              </p>
+            </AnimatedSection>
+
+            <AnimatedSection delay={0.3}>
+              <div className="flex flex-wrap gap-x-8 gap-y-4 mb-10">
+                <a
+                  href="#projects"
+                  className="inline-flex items-center gap-1.5 text-base font-medium text-slate-900 dark:text-white border-b-2 border-slate-900 dark:border-white pb-1 hover:text-purple-600 hover:border-purple-600 dark:hover:text-purple-400 dark:hover:border-purple-400 transition-colors"
+                >
+                  {t("hero", "viewProjects")} <ArrowDown className="w-4 h-4" />
+                </a>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center gap-1.5 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
+                >
+                  {t("hero", "contactMe")} <ArrowUpRight className="w-4 h-4" />
+                </a>
+                <button
+                  type="button"
+                  onClick={() => setDialogOpen(true)}
+                  disabled={isGenerating}
+                  className="inline-flex items-center gap-1.5 text-base font-medium text-slate-700 dark:text-slate-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors disabled:opacity-50"
+                >
+                  {t("resume", "downloadButton")}
+                  {isGenerating ? (
+                    <Loader2 className="w-4 h-4 animate-spin" />
+                  ) : (
+                    <Download className="w-4 h-4" />
+                  )}
+                </button>
+              </div>
+            </AnimatedSection>
+
+            <AnimatedSection delay={0.35}>
+              <div className="flex flex-wrap gap-x-6 gap-y-3">
+                <a
+                  href="https://www.linkedin.com/in/luis-ricardo-vanegas-granados-a4061920a/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  <Linkedin className="w-4 h-4" /> LinkedIn
+                </a>
+                <a
+                  href="https://github.com/LuisVanegasCOL"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  <Github className="w-4 h-4" /> GitHub
+                </a>
+                <a href="mailto:luisvanegraes@gmail.com" className={linkClass}>
+                  <Mail className="w-4 h-4" /> Email
+                </a>
+                <a href="tel:+34711257367" className={linkClass}>
+                  <Phone className="w-4 h-4" /> +34 711 257 367
+                </a>
+              </div>
+            </AnimatedSection>
+          </div>
+
+          <AnimatedSection delay={0.1}>
+            <div className="relative w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 mx-auto md:mx-0">
+              <div className="absolute inset-0 border border-slate-200 dark:border-slate-800" />
+              <img
+                src="/Perfil.webp"
+                alt="Luis Vanegas"
+                width="288"
+                height="288"
+                loading="eager"
+                decoding="async"
+                className="relative w-full h-full object-cover"
+              />
+              <span className="absolute -top-2 -left-2 font-mono text-xs text-slate-400 dark:text-slate-500 tracking-[0.2em] bg-white dark:bg-slate-950 px-2">
+                01
+              </span>
             </div>
-          </div>
-        </AnimatedSection>
+          </AnimatedSection>
+        </div>
       </div>
+
+      <CVDialog
+        open={dialogOpen}
+        onClose={() => setDialogOpen(false)}
+        onDownload={handleDownloadCV}
+        computeMatches={computeMatches}
+        isGenerating={isGenerating}
+      />
     </section>
   );
 };
