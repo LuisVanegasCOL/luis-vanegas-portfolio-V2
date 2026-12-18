@@ -124,7 +124,7 @@ const ProjectsSection = () => {
       <div>
         {projects.map((project, idx) => (
           <AnimatedSection key={project.title} delay={0.05 * idx}>
-            <article className="grid md:grid-cols-[1fr_240px] gap-8 md:gap-12 py-10 border-t border-slate-200 dark:border-slate-800">
+            <article className={`grid md:grid-cols-[1fr_240px] gap-8 md:gap-12 py-10 border-t border-slate-200 dark:border-slate-800 project-card-hover`}>
               <div>
                 <div className="flex items-baseline gap-4 mb-4">
                   <span className="font-mono text-xs text-slate-400 dark:text-slate-500 tracking-[0.2em]">
@@ -179,7 +179,7 @@ const ProjectsSection = () => {
               </div>
 
               <div className="order-first md:order-last">
-                <div className="aspect-[4/3] overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900">
+                <div className="aspect-[4/3] overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 project-image-hover">
                   <OptimizedImage
                     src={project.imageUrl}
                     alt={project.title}

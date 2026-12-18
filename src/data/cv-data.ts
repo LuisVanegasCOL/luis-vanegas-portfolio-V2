@@ -5,20 +5,21 @@ export type SkillGroup = {
 };
 
 export const SKILLS_GROUPS: SkillGroup[] = [
-  { number: "01", labelKey: "programmingLanguages", items: ["Python", "JavaScript", "TypeScript", "Java", "PHP"] },
-  { number: "02", labelKey: "frontendUi", items: ["React 18", "Vite", "Tailwind CSS", "HTML5", "CSS3", "shadcn/ui"] },
-  { number: "03", labelKey: "backendApis", items: ["Django", "Django REST Framework", "Spring Boot", "Node.js", "Express", "Flask"] },
-  { number: "04", labelKey: "cloudDevops", items: ["AWS S3", "Google Cloud", "Heroku", "Vercel", "Git", "GitHub Actions"] },
-  { number: "05", labelKey: "databases", items: ["PostgreSQL", "MySQL", "SQLite"] },
+  { number: "01", labelKey: "programmingLanguages", items: ["Python", "JavaScript", "TypeScript", "Java", "PHP", "Vue"] },
+  { number: "02", labelKey: "frontendUi", items: ["React 18", "Vue 3", "Vite", "Tailwind CSS", "HTML5", "CSS3", "shadcn/ui"] },
+  { number: "03", labelKey: "backendApis", items: ["Django", "Django REST Framework", "FastAPI", "Spring Boot", "Node.js", "Express", "Flask"] },
+  { number: "04", labelKey: "cloudDevops", items: ["Google Cloud", "Google Cloud Run", "Firebase", "Vercel", "Railway", "Heroku", "Git", "GitHub Actions"] },
+  { number: "05", labelKey: "databases", items: ["PostgreSQL", "MySQL", "SQLite", "Firebase Firestore"] },
   { number: "06", labelKey: "cybersecurity", items: ["Pentesting", "Hacking ético", "ISO 27001", "Análisis de vulnerabilidades", "Hardening", "Firewalls"] },
   { number: "07", labelKey: "softSkills", items: ["Trabajo en equipo", "Aprendizaje autónomo", "Resolución de problemas", "Comunicación", "Adaptabilidad"] },
 ];
 
-export const AI_MODELS = ["OpenAI", "Anthropic Claude", "DeepSeek", "Ollama", "OpenClaw"];
+export const AI_MODELS = ["OpenAI", "Anthropic Claude", "DeepSeek", "Ollama", "Google AI", "Meta Llama"];
 
 export const AI_PROTOCOLS = [
   "MCPs activos",
   "Model Context Protocol",
+  "Agent Development Kit (ADK)",
   "Spec-Driven Development",
   "LLMs locales",
   "API integrations",

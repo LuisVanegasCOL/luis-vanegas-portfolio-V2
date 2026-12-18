@@ -143,9 +143,16 @@ const HeroSection = () => {
   return (
     <section
       id="about"
-      className="min-h-screen pt-32 pb-16 px-6 md:px-10 flex flex-col justify-center bg-white dark:bg-slate-950"
+      className="min-h-screen pt-32 pb-16 px-6 md:px-10 flex flex-col justify-center bg-white dark:bg-slate-950 relative overflow-hidden"
     >
-      <div className="max-w-5xl mx-auto w-full">
+      {/* Fondo dinámico: blobs animados */}
+      <div className="absolute top-0 left-0 w-full h-full -z-10 overflow-hidden pointer-events-none">
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-purple-200/30 dark:bg-purple-900/20 rounded-full blur-[120px] animate-blob"></div>
+        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-blue-200/30 dark:bg-blue-900/20 rounded-full blur-[120px] animate-blob animation-delay-2000"></div>
+        <div className="absolute top-[30%] left-[30%] w-[30%] h-[30%] bg-pink-200/20 dark:bg-pink-900/10 rounded-full blur-[100px] animate-blob animation-delay-4000"></div>
+      </div>
+
+      <div className="max-w-5xl mx-auto w-full relative z-10">
         <AnimatedSection>
           <div className="flex items-center justify-between mb-12">
             <p className="font-mono text-xs text-slate-400 dark:text-slate-500 tracking-[0.2em] uppercase">
@@ -169,7 +176,7 @@ const HeroSection = () => {
             </AnimatedSection>
 
             <AnimatedSection delay={0.1}>
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-slate-900 dark:text-white leading-[0.95] mb-6">
+              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-primary via-purple-500 to-violet-400 leading-[0.95] mb-6">
                 Luis Ricardo<br />Vanegas G.
               </h1>
             </AnimatedSection>
